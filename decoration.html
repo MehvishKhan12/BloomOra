@@ -1,0 +1,853 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decoration Options | Bloomora – Event Management System</title>
+  <meta name="description" content="Explore decoration services with Bloomora in Pune." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .service-reviews {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .reviews-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      margin-bottom: 0.5rem;
+      color: var(--ink);
+    }
+
+    .reviews-summary {
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .review-item {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .review-item:last-child {
+      border-bottom: none;
+    }
+
+    .review-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    .review-stars {
+      color: #b88942;
+      letter-spacing: 2px;
+      margin: 0.25rem 0;
+    }
+
+    .review-message {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    .review-date {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin-top: 0.35rem;
+    }
+
+    .review-form {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--surface, #fff);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .review-form h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .review-form label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin: 0.7rem 0 0.35rem;
+    }
+
+    .review-form select,
+    .review-form textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font: inherit;
+      background: white;
+      color: var(--ink);
+    }
+
+    .review-form textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .review-submit {
+      margin-top: 0.85rem;
+      cursor: pointer;
+    }
+
+    .review-notice {
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .review-success {
+      color: #287447;
+    }
+
+    .review-error {
+      color: #a33a32;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link" aria-current="page">Explore Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="proposal.html" class="nav-link">Proposal</a>
+        <a href="feedback.html" class="nav-link">Feedback</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" id="header-auth-link" class="header-cta">Login / Sign Up</a>
+        <button type="button" id="header-logout-btn" class="header-cta is-secondary is-hidden">Sign Out</button>
+
+        <details class="mobile-nav">
+          <summary aria-label="Open navigation menu">Menu</summary>
+          <div class="mobile-drawer">
+            <a href="index.html">Home</a>
+            <a href="services.html" aria-current="page">Explore Services</a>
+            <a href="about.html">About Us</a>
+            <a href="proposal.html">Proposal</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="login.html" id="mobile-auth-link" class="drawer-cta">Login / Sign Up</a>
+            <button type="button" id="mobile-logout-btn" class="drawer-cta is-hidden">Sign Out</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero-banner is-compact">
+      <img
+        src="images/indian_decoration_floral_1796311468586.jpg"
+        alt="Blush pink roses, white mogra jasmine strings, brass bells and glowing diyas"
+        class="hero-bg-img"
+      />
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <a href="services.html" class="eyebrow-light" style="display:inline-block; margin-bottom:1.15rem;">
+          &larr; Back to Services
+        </a>
+
+        <div class="hero-stack animate-fade-up">
+          <p class="eyebrow-light">Bloomora Services · Fresh Flowers, Drapes &amp; Warm Lights</p>
+
+          <h1 class="display-hero">Decoration</h1>
+
+          <p class="hero-lead">
+            Fresh flowers, soft flowing fabrics, and warm glowing diyas turn any room or garden into a joyful place full of beauty.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Decoration Services from MongoDB -->
+    <section class="surface-champagne section-pad" id="available-decoration-services">
+      <div class="container">
+
+        <div class="section-head" style="margin-bottom:1.75rem;">
+          <div class="section-head-copy">
+            <p class="eyebrow">Bloomora Decoration Collection</p>
+            <h2 class="display-h2">Available Decoration Services</h2>
+            <p class="lead-text">
+              Explore decoration services added to Bloomora with their actual details and prices.
+            </p>
+          </div>
+        </div>
+
+        <div id="decoration-services-grid" class="options-grid">
+          <p class="card-desc">Loading available decoration services...</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="container section-pad">
+
+      <div class="section-head">
+        <div class="section-head-copy">
+          <p class="eyebrow">Photo Gallery</p>
+          <h2 class="display-h2">Sample Decoration Moods</h2>
+        </div>
+
+        <p class="card-kicker">Click any photo to view larger · Sample style ideas</p>
+      </div>
+
+      <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+
+        <a href="#d-lb-1" class="gallery-tile">
+          <img src="images/indian_decoration_floral_1796311468586.jpg" alt="Blush roses, mogra jasmine, brass bells, and diyas" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Mogra, Roses &amp; Brass Bells</span>
+            <span class="gallery-sub">Sample Decor Idea</span>
+          </div>
+        </a>
+
+        <a href="#d-lb-2" class="gallery-tile">
+          <img src="images/indian_venue_haveli_1796311469576.jpg" alt="Blush and marigold Indian wedding mandap" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Marigold &amp; Blush Mandap</span>
+            <span class="gallery-sub">Sample Decor Idea</span>
+          </div>
+        </a>
+
+        <a href="#d-lb-3" class="gallery-tile">
+          <img src="images/service_decoration_floral_1796310519449.jpg" alt="Pink flowers and cream roses with taper candles" />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Garden Rose Centerpiece</span>
+            <span class="gallery-sub">Sample Decor Idea</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Proposal CTA -->
+    <section class="container" style="padding-bottom:5rem;">
+
+      <div class="cta-band surface-blush" style="flex-direction:column; align-items:stretch; gap:2rem;">
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem;">
+
+          <div class="section-head-copy">
+            <h2 class="display-h2">Ready to Decorate Your Event?</h2>
+
+            <p class="lead-text" style="font-size:0.9375rem;">
+              Send us your event date with Decoration selected, or explore our other services.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="proposal.html?service=decoration" class="btn btn-primary">Request Proposal &rarr;</a>
+            <a href="services.html" class="btn btn-outline-ivory">&larr; Back to Services</a>
+          </div>
+
+        </div>
+
+        <div style="padding-top:1.25rem; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:0.75rem 1.5rem; font-size:0.8125rem; color:var(--ink-muted);">
+
+          <strong style="color:var(--ink);">More Services:</strong>
+
+          <a href="venue.html" style="text-decoration:underline; text-underline-offset:3px;">Venue</a>
+          <a href="catering.html" style="text-decoration:underline; text-underline-offset:3px;">Catering</a>
+          <a href="art.html" style="text-decoration:underline; text-underline-offset:3px;">Art</a>
+          <a href="photography.html" style="text-decoration:underline; text-underline-offset:3px;">Photography</a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Gallery Lightboxes -->
+  <div id="d-lb-1" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+      <img src="images/indian_decoration_floral_1796311468586.jpg" alt="Mogra, Roses and Brass Bells" />
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Mogra, Roses &amp; Brass Bells</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="d-lb-2" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+      <img src="images/indian_venue_haveli_1796311469576.jpg" alt="Marigold and Blush Mandap" />
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Marigold &amp; Blush Mandap</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="d-lb-3" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+      <img src="images/service_decoration_floral_1796310519449.jpg" alt="Garden Rose Centerpiece" />
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Garden Rose Centerpiece</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div style="display:flex; flex-direction:column; gap:0.85rem;">
+          <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+          <p class="card-desc" style="max-width:24rem;">
+            Friendly, colourful, and heartfelt event planning in Pune, Maharashtra, India—turning your special moments into timeless memories.
+          </p>
+
+          <p class="card-kicker">Pune, Maharashtra, India · Founded by Mehvish Khan</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Explore Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="proposal.html">Request Proposal</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-list">
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="decoration.html">Decoration</a></li>
+            <li><a href="art.html">Art</a></li>
+            <li><a href="photography.html">Photography</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Client Portal</h2>
+          <ul class="footer-list">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Create Account</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>Bloomora – Event Management System · Pune, Maharashtra, India</span>
+        <span>Photos on this site are sample style ideas; real services and details are planned based on your event date.</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Login / Logout -->
+  <script>
+    (function () {
+      var name = localStorage.getItem('bloomora_active_name');
+
+      var authLink = document.getElementById('header-auth-link');
+      var logoutBtn = document.getElementById('header-logout-btn');
+      var mobAuth = document.getElementById('mobile-auth-link');
+      var mobLogout = document.getElementById('mobile-logout-btn');
+
+      if (name) {
+        var first = name.split(' ')[0];
+
+        if (authLink) {
+          authLink.classList.add('is-hidden');
+        }
+
+        if (logoutBtn) {
+          logoutBtn.textContent = 'Sign Out (' + first + ')';
+          logoutBtn.classList.remove('is-hidden');
+
+          logoutBtn.onclick = function () {
+            localStorage.removeItem('bloomora_active_name');
+            localStorage.removeItem('bloomora_active_email');
+            localStorage.removeItem('bloomora_active_phone');
+            location.reload();
+          };
+        }
+
+        if (mobAuth) {
+          mobAuth.classList.add('is-hidden');
+        }
+
+        if (mobLogout) {
+          mobLogout.textContent = 'Sign Out (' + first + ')';
+          mobLogout.classList.remove('is-hidden');
+
+          mobLogout.onclick = function () {
+            localStorage.removeItem('bloomora_active_name');
+            localStorage.removeItem('bloomora_active_email');
+            localStorage.removeItem('bloomora_active_phone');
+            location.reload();
+          };
+        }
+      }
+    })();
+  </script>
+
+  <!-- Decoration Services and Customer Reviews -->
+  <script>
+    const decorationGrid = document.getElementById('decoration-services-grid');
+
+    const API_BASE = 'http://localhost:5000';
+
+    function escapeHTML(value) {
+      return String(value ?? '').replace(/[&<>"']/g, function (character) {
+        const entities = {
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#039;'
+        };
+
+        return entities[character];
+      });
+    }
+
+    function formatPrice(value) {
+      if (value === undefined || value === null || value === '') {
+        return 'Price on request';
+      }
+
+      return '₹' + Number(value).toLocaleString('en-IN');
+    }
+
+    function getServiceImage(photo) {
+      if (!photo) {
+        return 'images/indian_decoration_floral_1796311468586.jpg';
+      }
+
+      if (photo.startsWith('http://') || photo.startsWith('https://')) {
+        return photo;
+      }
+
+      return API_BASE + '/' + photo.replace(/^\/+/, '');
+    }
+
+    function getUserToken() {
+      return (
+        localStorage.getItem('bloomora_token') ||
+        localStorage.getItem('userToken') ||
+        localStorage.getItem('token') ||
+        ''
+      );
+    }
+
+    function renderStars(rating) {
+      const rounded = Math.round(Number(rating) || 0);
+      return '★'.repeat(rounded) + '☆'.repeat(5 - rounded);
+    }
+
+    function formatReviewDate(dateValue) {
+      if (!dateValue) return '';
+
+      const date = new Date(dateValue);
+
+      if (Number.isNaN(date.getTime())) return '';
+
+      return date.toLocaleDateString('en-IN', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+    }
+
+    async function loadServiceReviews(service) {
+      const serviceId = service._id;
+      const reviewContainer = document.getElementById('reviews-' + serviceId);
+
+      if (!reviewContainer) return;
+
+      try {
+        const response = await fetch(
+          API_BASE + '/api/reviews/' + encodeURIComponent(serviceId)
+        );
+
+        if (!response.ok) {
+          throw new Error('Could not load reviews.');
+        }
+
+        const data = await response.json();
+
+        const reviews = Array.isArray(data.reviews) ? data.reviews : [];
+        const averageRating = Number(data.averageRating || 0);
+        const count = Number(data.count || reviews.length);
+
+        let reviewsHTML = `
+          <div class="reviews-heading">Customer Reviews</div>
+          <p class="reviews-summary">
+            ${count > 0
+              ? renderStars(averageRating) + ' ' + averageRating.toFixed(1) + ' out of 5 · ' + count + ' review(s)'
+              : 'No reviews yet. Be the first to share your experience!'}
+          </p>
+        `;
+
+        if (reviews.length > 0) {
+          reviewsHTML += reviews.map(function (review) {
+            return `
+              <div class="review-item">
+                <div class="review-name">${escapeHTML(review.name || 'Customer')}</div>
+                <div class="review-stars">${renderStars(review.rating)}</div>
+                <p class="review-message">${escapeHTML(review.message || '')}</p>
+                <span class="review-date">${escapeHTML(formatReviewDate(review.createdAt))}</span>
+              </div>
+            `;
+          }).join('');
+        }
+
+        reviewContainer.innerHTML = reviewsHTML;
+
+        await loadReviewEligibility(service);
+
+      } catch (error) {
+        console.error('Review loading error:', error);
+
+        reviewContainer.innerHTML = `
+          <div class="reviews-heading">Customer Reviews</div>
+          <p class="review-notice">
+            Reviews are temporarily unavailable. Please try again later.
+          </p>
+        `;
+      }
+    }
+
+    async function loadReviewEligibility(service) {
+      const serviceId = service._id;
+      const eligibilityContainer = document.getElementById('eligibility-' + serviceId);
+
+      if (!eligibilityContainer) return;
+
+      const token = getUserToken();
+
+      if (!token) {
+        eligibilityContainer.innerHTML = `
+          <p class="review-notice">
+            Please <a href="login.html" style="text-decoration:underline;">log in</a>
+            to check whether you can review this service.
+            Reviews can be submitted by customers with confirmed bookings only.
+          </p>
+        `;
+        return;
+      }
+
+      try {
+        const response = await fetch(
+          API_BASE + '/api/reviews/' + encodeURIComponent(serviceId) + '/eligibility',
+          {
+            headers: {
+              'Authorization': 'Bearer ' + token
+            }
+          }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.message || 'Unable to check review eligibility.');
+        }
+
+        if (data.alreadyReviewed) {
+          eligibilityContainer.innerHTML = `
+            <p class="review-notice">
+              Thank you! You have already submitted a review for this service.
+            </p>
+          `;
+          return;
+        }
+
+        if (!data.canReview) {
+          eligibilityContainer.innerHTML = `
+            <p class="review-notice">
+              ${escapeHTML(data.message || 'Only customers with a confirmed booking for this service can submit a review.')}
+            </p>
+          `;
+          return;
+        }
+
+        eligibilityContainer.innerHTML = `
+          <form class="review-form" id="review-form-${serviceId}">
+            <h4>Share Your Experience</h4>
+
+            <label for="rating-${serviceId}">Your Rating</label>
+            <select id="rating-${serviceId}" name="rating" required>
+              <option value="">Select your rating</option>
+              <option value="5">★★★★★ - Excellent</option>
+              <option value="4">★★★★ - Very Good</option>
+              <option value="3">★★★ - Good</option>
+              <option value="2">★★ - Fair</option>
+              <option value="1">★ - Poor</option>
+            </select>
+
+            <label for="message-${serviceId}">Your Review</label>
+            <textarea
+              id="message-${serviceId}"
+              name="message"
+              minlength="5"
+              maxlength="1000"
+              placeholder="Tell us about your experience with this decoration service..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary review-submit">
+              Submit Review
+            </button>
+
+            <p class="review-notice" id="review-message-${serviceId}"></p>
+          </form>
+        `;
+
+        const form = document.getElementById('review-form-' + serviceId);
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          submitServiceReview(service);
+        });
+
+      } catch (error) {
+        console.error('Review eligibility error:', error);
+
+        eligibilityContainer.innerHTML = `
+          <p class="review-notice review-error">
+            ${escapeHTML(error.message || 'Unable to check review eligibility. Please log in again.')}
+          </p>
+        `;
+      }
+    }
+
+    async function submitServiceReview(service) {
+      const serviceId = service._id;
+      const ratingElement = document.getElementById('rating-' + serviceId);
+      const messageElement = document.getElementById('message-' + serviceId);
+      const feedbackElement = document.getElementById('review-message-' + serviceId);
+      const form = document.getElementById('review-form-' + serviceId);
+
+      const rating = Number(ratingElement.value);
+      const message = messageElement.value.trim();
+      const token = getUserToken();
+
+      if (!rating || rating < 1 || rating > 5) {
+        feedbackElement.textContent = 'Please select a rating.';
+        feedbackElement.className = 'review-notice review-error';
+        return;
+      }
+
+      if (message.length < 5) {
+        feedbackElement.textContent = 'Please write at least 5 characters.';
+        feedbackElement.className = 'review-notice review-error';
+        return;
+      }
+
+      if (!token) {
+        feedbackElement.textContent = 'Please log in again to submit your review.';
+        feedbackElement.className = 'review-notice review-error';
+        return;
+      }
+
+      const submitButton = form.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      submitButton.textContent = 'Submitting...';
+
+      try {
+        const response = await fetch(API_BASE + '/api/reviews', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + token
+          },
+          body: JSON.stringify({
+            serviceId: serviceId,
+            rating: rating,
+            message: message
+          })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.message || 'Unable to submit your review.');
+        }
+
+        feedbackElement.textContent = 'Your review has been submitted successfully. Thank you!';
+        feedbackElement.className = 'review-notice review-success';
+
+        await loadServiceReviews(service);
+
+      } catch (error) {
+        console.error('Review submission error:', error);
+
+        feedbackElement.textContent = error.message || 'Something went wrong. Please try again.';
+        feedbackElement.className = 'review-notice review-error';
+
+        submitButton.disabled = false;
+        submitButton.textContent = 'Submit Review';
+      }
+    }
+
+    async function loadDecorationServices() {
+      if (!decorationGrid) {
+        console.error('Decoration services grid not found. Check the loaded HTML file.');
+        return;
+      }
+
+      try {
+        const response = await fetch(API_BASE + '/api/services');
+
+        if (!response.ok) {
+          throw new Error('Unable to fetch decoration services.');
+        }
+
+        const services = await response.json();
+
+        const decorationServices = services.filter(function (service) {
+          return service.category === 'Decoration' && service.status === 'Active';
+        });
+
+        if (decorationServices.length === 0) {
+          decorationGrid.innerHTML = `
+            <p class="card-desc">
+              No decoration services are currently available. Please check again later.
+            </p>
+          `;
+          return;
+        }
+
+        decorationGrid.innerHTML = decorationServices.map(function (service) {
+          const image = getServiceImage(service.photo);
+          const serviceId = escapeHTML(service._id);
+
+          return `
+            <article class="option-card">
+
+              <div class="option-media">
+                <img
+                  src="${escapeHTML(image)}"
+                  alt="${escapeHTML(service.serviceName || 'Decoration Service')}"
+                  onerror="this.src='images/indian_decoration_floral_1796311468586.jpg'"
+                />
+              </div>
+
+              <div class="option-content">
+
+                <div class="option-top">
+
+                  <div class="option-meta-row">
+                    <span class="pillar-num">✿</span>
+                    <span class="eyebrow">Decoration Service</span>
+                  </div>
+
+                  <h3 class="option-title">
+                    ${escapeHTML(service.serviceName || 'Decoration Service')}
+                  </h3>
+
+                  <p class="option-desc">
+                    ${escapeHTML(service.description || 'Explore this decoration service for your event.')}
+                  </p>
+
+                  <div class="option-specs">
+
+                    <span>
+                      <strong>Location:</strong>
+                      ${escapeHTML(service.location || 'Not specified')}
+                    </span>
+
+                    <span>
+                      <strong>Capacity:</strong>
+                      ${service.capacity ? escapeHTML(service.capacity) : 'Contact for details'}
+                    </span>
+
+                    <span>
+                      <strong>Price:</strong>
+                      ${formatPrice(service.basePrice)}
+                    </span>
+
+                    <span>
+                      <strong>Advance Deposit:</strong>
+                      ${formatPrice(service.advanceDeposit)}
+                    </span>
+
+                  </div>
+
+                </div>
+
+                <a
+                  href="proposal.html?service=decoration&option=${encodeURIComponent(service.serviceName || '')}"
+                  class="text-link"
+                >
+                  Request Proposal &rarr;
+                </a>
+
+                <div class="service-reviews" id="reviews-${serviceId}">
+                  <p class="review-notice">Loading customer reviews...</p>
+                </div>
+
+                <div id="eligibility-${serviceId}"></div>
+
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        decorationServices.forEach(function (service) {
+          loadServiceReviews(service);
+        });
+
+      } catch (error) {
+        console.error('Decoration Services Error:', error);
+
+        decorationGrid.innerHTML = `
+          <p class="card-desc">
+            Unable to load decoration services. Please make sure the Bloomora server is running and try again.
+          </p>
+        `;
+      }
+    }
+
+    loadDecorationServices();
+  </script>
+
+</body>
+</html>

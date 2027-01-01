@@ -1,0 +1,1071 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography Options | Bloomora – Event Management System</title>
+  <meta name="description" content="Explore photography services with Bloomora in Pune." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .service-reviews {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .reviews-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--ink);
+    }
+
+    .review-summary {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-bottom: 1rem;
+    }
+
+    .review-stars {
+      color: #c18a35;
+      letter-spacing: 2px;
+      font-size: 1rem;
+    }
+
+    .review-item {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .review-item:last-child {
+      border-bottom: none;
+    }
+
+    .review-name {
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 0.9rem;
+    }
+
+    .review-date {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin-top: 0.2rem;
+    }
+
+    .review-message {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+
+    .review-empty,
+    .review-eligibility {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      line-height: 1.6;
+      margin: 0.75rem 0;
+    }
+
+    .review-form {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--surface, #fff);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .review-form h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      color: var(--ink);
+    }
+
+    .review-form label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin: 0.75rem 0 0.35rem;
+      color: var(--ink);
+    }
+
+    .review-form select,
+    .review-form textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      font: inherit;
+      font-size: 0.85rem;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .review-form textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .review-submit {
+      margin-top: 0.9rem;
+      border: none;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .review-submit:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .review-status {
+      font-size: 0.82rem;
+      margin-top: 0.7rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link" aria-current="page">Explore Services</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="proposal.html" class="nav-link">Proposal</a>
+        <a href="feedback.html" class="nav-link">Feedback</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" id="header-auth-link" class="header-cta">Login / Sign Up</a>
+        <button type="button" id="header-logout-btn" class="header-cta is-secondary is-hidden">Sign Out</button>
+
+        <details class="mobile-nav">
+          <summary aria-label="Open navigation menu">Menu</summary>
+
+          <div class="mobile-drawer">
+            <a href="index.html">Home</a>
+            <a href="services.html" aria-current="page">Explore Services</a>
+            <a href="about.html">About Us</a>
+            <a href="proposal.html">Proposal</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="login.html" id="mobile-auth-link" class="drawer-cta">Login / Sign Up</a>
+            <button type="button" id="mobile-logout-btn" class="drawer-cta is-hidden">Sign Out</button>
+          </div>
+        </details>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero-banner is-compact">
+
+      <img
+        src="images/indian_photography_sangeet_1796311469428.jpg"
+        alt="Smiling Indian couple and family celebrating together"
+        class="hero-bg-img"
+      />
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+
+        <a href="services.html" class="eyebrow-light" style="display:inline-block; margin-bottom:1.15rem;">
+          &larr; Back to Services
+        </a>
+
+        <div class="hero-stack animate-fade-up">
+
+          <p class="eyebrow-light">
+            Bloomora Services · Real Smiles &amp; Happy Memories
+          </p>
+
+          <h1 class="display-hero">Photography</h1>
+
+          <p class="hero-lead">
+            Photos keep the happiest feelings alive—rose petal showers, dancing cousins, proud grandparents, and quiet sunlit smiles.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Photography Services -->
+    <section class="surface-champagne section-pad" id="available-photography-services">
+
+      <div class="container">
+
+        <div class="section-head" style="margin-bottom:1.75rem;">
+
+          <div class="section-head-copy">
+            <p class="eyebrow">Explore Photography Options</p>
+            <h2 class="display-h2">Available Photography Services</h2>
+          </div>
+
+          <p class="card-kicker">
+            Explore our available photography packages and keepsake services.
+          </p>
+
+        </div>
+
+        <div id="photography-services-grid" class="options-grid">
+          <p class="card-desc">Loading available photography services...</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="container section-pad">
+
+      <div class="section-head">
+
+        <div class="section-head-copy">
+          <p class="eyebrow">Photo Gallery</p>
+          <h2 class="display-h2">Sample Photography Moods</h2>
+        </div>
+
+        <p class="card-kicker">
+          Click any photo to view larger · Sample style ideas
+        </p>
+
+      </div>
+
+      <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+
+        <a href="#p-lb-1" class="gallery-tile">
+          <img
+            src="images/indian_photography_sangeet_1796311469428.jpg"
+            alt="Indian couple and family throwing rose petals"
+          />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Rose Petal Haldi Joy</span>
+            <span class="gallery-sub">Sample Photo Idea</span>
+          </div>
+        </a>
+
+        <a href="#p-lb-2" class="gallery-tile">
+          <img
+            src="images/indian_hero_celebration_1796311469171.jpg"
+            alt="Smiling Indian guests at an evening courtyard banquet"
+          />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Happy Banquet Smiles</span>
+            <span class="gallery-sub">Sample Photo Idea</span>
+          </div>
+        </a>
+
+        <a href="#p-lb-3" class="gallery-tile">
+          <img
+            src="images/indian_decoration_floral_1796311468586.jpg"
+            alt="Close-up of Indian rose and mogra decor with diyas"
+          />
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Floral &amp; Diya Details</span>
+            <span class="gallery-sub">Sample Photo Idea</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="container" style="padding-bottom:5rem;">
+
+      <div class="cta-band surface-blush" style="flex-direction:column; align-items:stretch; gap:2rem;">
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem;">
+
+          <div class="section-head-copy">
+
+            <h2 class="display-h2">
+              Want Photography Included in Your Plan?
+            </h2>
+
+            <p class="lead-text" style="font-size:0.9375rem;">
+              Send us your event date with Photography selected, or explore our other services.
+            </p>
+
+          </div>
+
+          <div class="hero-actions">
+
+            <a href="proposal.html?service=photography" class="btn btn-primary">
+              Request Proposal &rarr;
+            </a>
+
+            <a href="services.html" class="btn btn-outline-ivory">
+              &larr; Back to Services
+            </a>
+
+          </div>
+
+        </div>
+
+        <div style="padding-top:1.25rem; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:0.75rem 1.5rem; font-size:0.8125rem; color:var(--ink-muted);">
+
+          <strong style="color:var(--ink);">More Services:</strong>
+
+          <a href="venue.html" style="text-decoration:underline; text-underline-offset:3px;">Venue</a>
+          <a href="catering.html" style="text-decoration:underline; text-underline-offset:3px;">Catering</a>
+          <a href="decoration.html" style="text-decoration:underline; text-underline-offset:3px;">Decoration</a>
+          <a href="art.html" style="text-decoration:underline; text-underline-offset:3px;">Art</a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Gallery Lightboxes -->
+  <div id="p-lb-1" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+
+      <img
+        src="images/indian_photography_sangeet_1796311469428.jpg"
+        alt="Rose Petal Haldi Joy"
+      />
+
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Rose Petal Haldi Joy</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="p-lb-2" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+
+      <img
+        src="images/indian_hero_celebration_1796311469171.jpg"
+        alt="Happy Banquet Smiles"
+      />
+
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Happy Banquet Smiles</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="p-lb-3" class="lightbox">
+    <div class="lightbox-box">
+      <a href="#" class="lightbox-close" aria-label="Close">&times;</a>
+
+      <img
+        src="images/indian_decoration_floral_1796311468586.jpg"
+        alt="Floral and Diya Details"
+      />
+
+      <div class="lightbox-meta">
+        <span class="font-serif" style="font-size:1.2rem;">Floral &amp; Diya Details</span>
+        <span class="card-kicker">Sample style photo</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div style="display:flex; flex-direction:column; gap:0.85rem;">
+
+          <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+          <p class="card-desc" style="max-width:24rem;">
+            Friendly, colourful, and heartfelt event planning in Pune, Maharashtra, India—turning your special moments into timeless memories.
+          </p>
+
+          <p class="card-kicker">
+            Pune, Maharashtra, India · Founded by Mehvish Khan
+          </p>
+
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Explore Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="proposal.html">Request Proposal</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Services</h2>
+
+          <ul class="footer-list">
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="decoration.html">Decoration</a></li>
+            <li><a href="art.html">Art</a></li>
+            <li><a href="photography.html">Photography</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Client Portal</h2>
+
+          <ul class="footer-list">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Create Account</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>Bloomora – Event Management System · Pune, Maharashtra, India</span>
+        <span>Photos on this site are sample style ideas; real venues and details are planned based on your event date.</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Fetch Photography Services and Customer Reviews -->
+  <script>
+
+    const photographyGrid = document.getElementById('photography-services-grid');
+
+    const API_BASE = 'http://localhost:5000';
+
+    function escapeHTML(value) {
+      return String(value ?? '').replace(/[&<>"']/g, function (character) {
+
+        const entities = {
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        };
+
+        return entities[character];
+
+      });
+    }
+
+    function formatPrice(value) {
+
+      const price = Number(value);
+
+      if (!Number.isFinite(price)) {
+        return 'Price on request';
+      }
+
+      return '₹' + price.toLocaleString('en-IN');
+
+    }
+
+    function getServiceImage(photo) {
+
+      if (!photo) {
+        return 'images/indian_photography_sangeet_1796311469428.jpg';
+      }
+
+      if (/^https?:\/\//i.test(photo)) {
+        return photo;
+      }
+
+      return API_BASE + '/' + photo.replace(/^\/+/, '');
+
+    }
+
+    function getUserToken() {
+
+      return localStorage.getItem('bloomora_token') ||
+             localStorage.getItem('userToken') ||
+             localStorage.getItem('token') ||
+             '';
+
+    }
+
+    function getStars(rating) {
+
+      const roundedRating = Math.round(Number(rating) || 0);
+
+      return '★'.repeat(roundedRating) + '☆'.repeat(5 - roundedRating);
+
+    }
+
+    function getReviewDate(date) {
+
+      if (!date) return '';
+
+      const formattedDate = new Date(date);
+
+      if (Number.isNaN(formattedDate.getTime())) return '';
+
+      return formattedDate.toLocaleDateString('en-IN', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+
+    }
+
+    async function loadServiceReviews(service) {
+
+      const reviewContainer = document.getElementById(
+        'reviews-' + service._id
+      );
+
+      if (!reviewContainer) return;
+
+      reviewContainer.innerHTML = `
+        <p class="review-empty">Loading customer reviews...</p>
+      `;
+
+      try {
+
+        const response = await fetch(
+          API_BASE + '/api/reviews/' + encodeURIComponent(service._id)
+        );
+
+        if (!response.ok) {
+          throw new Error('Unable to load reviews.');
+        }
+
+        const data = await response.json();
+
+        const reviews = data.reviews || [];
+
+        const averageRating = Number(data.averageRating || 0);
+        const totalReviews = Number(data.count || reviews.length);
+
+        let reviewsHTML = `
+          <div class="service-reviews">
+
+            <h3 class="reviews-heading">Customer Reviews</h3>
+
+            <div class="review-summary">
+              <span class="review-stars">${getStars(averageRating)}</span>
+              <strong>${averageRating.toFixed(1)}/5</strong>
+              · ${totalReviews} review(s)
+            </div>
+        `;
+
+        if (reviews.length === 0) {
+
+          reviewsHTML += `
+            <p class="review-empty">
+              No reviews yet. Customer reviews will appear here.
+            </p>
+          `;
+
+        } else {
+
+          reviews.forEach(function (review) {
+
+            reviewsHTML += `
+              <div class="review-item">
+
+                <div class="review-name">
+                  ${escapeHTML(review.name || 'Customer')}
+                </div>
+
+                <div class="review-stars">
+                  ${getStars(review.rating)}
+                </div>
+
+                <div class="review-date">
+                  ${escapeHTML(getReviewDate(review.createdAt))}
+                </div>
+
+                <p class="review-message">
+                  ${escapeHTML(review.message || '')}
+                </p>
+
+              </div>
+            `;
+
+          });
+
+        }
+
+        reviewsHTML += `
+            <div id="review-eligibility-${service._id}">
+              <p class="review-eligibility">
+                Checking review eligibility...
+              </p>
+            </div>
+
+          </div>
+        `;
+
+        reviewContainer.innerHTML = reviewsHTML;
+
+        await checkReviewEligibility(service);
+
+      } catch (error) {
+
+        console.error('Review loading error:', error);
+
+        reviewContainer.innerHTML = `
+          <div class="service-reviews">
+            <h3 class="reviews-heading">Customer Reviews</h3>
+            <p class="review-empty">
+              Unable to load customer reviews right now.
+            </p>
+          </div>
+        `;
+
+      }
+
+    }
+
+    async function checkReviewEligibility(service) {
+
+      const eligibilityContainer = document.getElementById(
+        'review-eligibility-' + service._id
+      );
+
+      if (!eligibilityContainer) return;
+
+      const token = getUserToken();
+
+      if (!token) {
+
+        eligibilityContainer.innerHTML = `
+          <p class="review-eligibility">
+            Please log in to check whether you are eligible to review this service.
+            Only customers with a confirmed booking can submit a review.
+          </p>
+        `;
+
+        return;
+
+      }
+
+      try {
+
+        const response = await fetch(
+          API_BASE + '/api/reviews/' +
+          encodeURIComponent(service._id) + '/eligibility',
+          {
+            headers: {
+              'Authorization': 'Bearer ' + token
+            }
+          }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.message || 'Unable to check eligibility.');
+        }
+
+        if (data.alreadyReviewed) {
+
+          eligibilityContainer.innerHTML = `
+            <p class="review-eligibility">
+              Thank you! You have already submitted a review for this service.
+            </p>
+          `;
+
+          return;
+
+        }
+
+        if (!data.canReview) {
+
+          eligibilityContainer.innerHTML = `
+            <p class="review-eligibility">
+              ${escapeHTML(data.message || 'Only customers with a confirmed booking can review this service.')}
+            </p>
+          `;
+
+          return;
+
+        }
+
+        eligibilityContainer.innerHTML = `
+          <form class="review-form" id="review-form-${service._id}">
+
+            <h4>Share Your Experience</h4>
+
+            <label for="review-rating-${service._id}">
+              Your Rating
+            </label>
+
+            <select id="review-rating-${service._id}" required>
+              <option value="">Select your rating</option>
+              <option value="5">★★★★★ - Excellent</option>
+              <option value="4">★★★★ - Very Good</option>
+              <option value="3">★★★ - Good</option>
+              <option value="2">★★ - Fair</option>
+              <option value="1">★ - Poor</option>
+            </select>
+
+            <label for="review-message-${service._id}">
+              Your Review
+            </label>
+
+            <textarea
+              id="review-message-${service._id}"
+              minlength="5"
+              maxlength="1000"
+              placeholder="Share your experience with this photography service..."
+              required
+            ></textarea>
+
+            <button
+              type="submit"
+              class="btn btn-primary review-submit"
+              id="review-submit-${service._id}"
+            >
+              Submit Review
+            </button>
+
+            <p
+              class="review-status"
+              id="review-status-${service._id}"
+              aria-live="polite"
+            ></p>
+
+          </form>
+        `;
+
+        const reviewForm = document.getElementById(
+          'review-form-' + service._id
+        );
+
+        reviewForm.addEventListener('submit', function (event) {
+
+          event.preventDefault();
+
+          submitServiceReview(service);
+
+        });
+
+      } catch (error) {
+
+        console.error('Review eligibility error:', error);
+
+        eligibilityContainer.innerHTML = `
+          <p class="review-eligibility">
+            Unable to check review eligibility. Please log in again and try.
+          </p>
+        `;
+
+      }
+
+    }
+
+    async function submitServiceReview(service) {
+
+      const ratingInput = document.getElementById(
+        'review-rating-' + service._id
+      );
+
+      const messageInput = document.getElementById(
+        'review-message-' + service._id
+      );
+
+      const statusElement = document.getElementById(
+        'review-status-' + service._id
+      );
+
+      const submitButton = document.getElementById(
+        'review-submit-' + service._id
+      );
+
+      const token = getUserToken();
+
+      if (!token) {
+
+        statusElement.textContent = 'Please log in before submitting a review.';
+        return;
+
+      }
+
+      const rating = Number(ratingInput.value);
+      const message = messageInput.value.trim();
+
+      if (!rating || rating < 1 || rating > 5) {
+
+        statusElement.textContent = 'Please select a rating.';
+        return;
+
+      }
+
+      if (message.length < 5) {
+
+        statusElement.textContent = 'Your review must contain at least 5 characters.';
+        return;
+
+      }
+
+      submitButton.disabled = true;
+      submitButton.textContent = 'Submitting...';
+
+      statusElement.textContent = '';
+
+      try {
+
+        const response = await fetch(API_BASE + '/api/reviews', {
+
+          method: 'POST',
+
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + token
+          },
+
+          body: JSON.stringify({
+            serviceId: service._id,
+            rating: rating,
+            message: message
+          })
+
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.message || 'Unable to submit your review.');
+        }
+
+        alert('Your review has been submitted successfully!');
+
+        await loadServiceReviews(service);
+
+      } catch (error) {
+
+        console.error('Review submission error:', error);
+
+        statusElement.textContent = error.message ||
+          'Something went wrong. Please try again.';
+
+        submitButton.disabled = false;
+        submitButton.textContent = 'Submit Review';
+
+      }
+
+    }
+
+    async function loadPhotographyServices() {
+
+      if (!photographyGrid) {
+        console.error('Photography services grid not found. Check the loaded HTML file.');
+        return;
+      }
+
+      try {
+
+        const response = await fetch(API_BASE + '/api/services');
+
+        if (!response.ok) {
+          throw new Error('Unable to fetch services from the server.');
+        }
+
+        const services = await response.json();
+
+        const photographyServices = services.filter(function (service) {
+          return service.category === 'Photography' &&
+                 service.status === 'Active';
+        });
+
+        if (photographyServices.length === 0) {
+
+          photographyGrid.innerHTML = `
+            <p class="card-desc">
+              No photography services are currently available. Please check back later.
+            </p>
+          `;
+
+          return;
+
+        }
+
+        photographyGrid.innerHTML = photographyServices.map(function (service) {
+
+          const image = escapeHTML(getServiceImage(service.photo));
+          const name = escapeHTML(service.serviceName || 'Photography Service');
+          const description = escapeHTML(service.description || 'Contact us for more details about this service.');
+          const location = escapeHTML(service.location || 'Location on request');
+          const capacity = escapeHTML(service.capacity || 'As per requirement');
+          const price = escapeHTML(formatPrice(service.basePrice));
+          const advance = escapeHTML(formatPrice(service.advanceDeposit));
+          const option = encodeURIComponent(service.serviceName || '');
+
+          return `
+
+            <article class="option-card">
+
+              <div class="option-media">
+
+                <img
+                  src="${image}"
+                  alt="${name}"
+                  onerror="this.onerror=null; this.src='images/indian_photography_sangeet_1796311469428.jpg';"
+                />
+
+              </div>
+
+              <div class="option-content">
+
+                <div class="option-top">
+
+                  <div class="option-meta-row">
+                    <span class="eyebrow">Photography Service</span>
+                  </div>
+
+                  <h3 class="option-title">${name}</h3>
+
+                  <p class="option-desc">${description}</p>
+
+                  <div class="option-specs">
+
+                    <span><strong>Location:</strong> ${location}</span>
+
+                    <span><strong>Capacity:</strong> ${capacity}</span>
+
+                    <span><strong>Starting Price:</strong> ${price}</span>
+
+                    <span><strong>Advance Deposit:</strong> ${advance}</span>
+
+                  </div>
+
+                </div>
+
+                <a
+                  href="proposal.html?service=photography&option=${option}"
+                  class="text-link"
+                >
+                  Request Proposal &rarr;
+                </a>
+
+                <div
+                  class="review-container"
+                  id="reviews-${escapeHTML(service._id)}"
+                >
+                  <p class="review-empty">
+                    Loading customer reviews...
+                  </p>
+                </div>
+
+              </div>
+
+            </article>
+
+          `;
+
+        }).join('');
+
+        photographyServices.forEach(function (service) {
+          loadServiceReviews(service);
+        });
+
+      } catch (error) {
+
+        console.error('Photography Services Error:', error);
+
+        photographyGrid.innerHTML = `
+          <p class="card-desc">
+            Unable to load photography services right now. Please make sure the server is running and try again.
+          </p>
+        `;
+
+      }
+
+    }
+
+    loadPhotographyServices();
+
+  </script>
+
+  <!-- Login and Logout -->
+  <script>
+
+    (function () {
+
+      var name = localStorage.getItem('bloomora_active_name');
+
+      var authLink = document.getElementById('header-auth-link');
+      var logoutBtn = document.getElementById('header-logout-btn');
+
+      var mobAuth = document.getElementById('mobile-auth-link');
+      var mobLogout = document.getElementById('mobile-logout-btn');
+
+      if (name) {
+
+        var first = name.split(' ')[0];
+
+        if (authLink) {
+          authLink.classList.add('is-hidden');
+        }
+
+        if (logoutBtn) {
+
+          logoutBtn.textContent = 'Sign Out (' + first + ')';
+          logoutBtn.classList.remove('is-hidden');
+
+          logoutBtn.onclick = function () {
+
+            localStorage.removeItem('bloomora_active_name');
+            localStorage.removeItem('bloomora_active_email');
+            localStorage.removeItem('bloomora_active_phone');
+
+            location.reload();
+
+          };
+
+        }
+
+        if (mobAuth) {
+          mobAuth.classList.add('is-hidden');
+        }
+
+        if (mobLogout) {
+
+          mobLogout.textContent = 'Sign Out (' + first + ')';
+          mobLogout.classList.remove('is-hidden');
+
+          mobLogout.onclick = function () {
+
+            localStorage.removeItem('bloomora_active_name');
+            localStorage.removeItem('bloomora_active_email');
+            localStorage.removeItem('bloomora_active_phone');
+
+            location.reload();
+
+          };
+
+        }
+
+      }
+
+    })();
+
+  </script>
+
+</body>
+</html>

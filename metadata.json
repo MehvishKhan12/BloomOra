@@ -1,0 +1,6 @@
+{
+  "name": "Event Ledger Admin",
+  "description": "Pure HTML and CSS admin panel for managing event services, booking requests, and payment statuses in Indian Rupees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

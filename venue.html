@@ -1,0 +1,1371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Venue Options | Bloomora – Event Management System</title>
+
+    <meta name="description" content="Explore venue services with Bloomora in Pune.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* SERVICE REVIEW SECTION */
+
+        .service-review-section {
+            margin-top: 1.5rem;
+            padding: 1.25rem;
+            background: #faf7f3;
+            border: 1px solid #e8dfd5;
+            border-radius: 10px;
+        }
+
+        .service-review-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-review-heading h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            color: #33251f;
+            margin: 0;
+        }
+
+        .review-summary {
+            font-size: 0.8rem;
+            color: #806b5d;
+        }
+
+        .review-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .review-item {
+            padding: 0.9rem;
+            background: white;
+            border: 1px solid #eee5dc;
+            border-radius: 8px;
+        }
+
+        .review-item strong {
+            display: block;
+            color: #392b25;
+            margin-bottom: 0.3rem;
+        }
+
+        .review-stars {
+            display: block;
+            color: #c18b42;
+            letter-spacing: 2px;
+            margin-bottom: 0.4rem;
+        }
+
+        .review-item p {
+            font-size: 0.88rem;
+            color: #655b54;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .review-note {
+            font-size: 0.85rem;
+            color: #75675d;
+            line-height: 1.6;
+            margin: 0.7rem 0;
+        }
+
+        .service-review-form {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            margin-top: 1rem;
+        }
+
+        .service-review-form label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #45352c;
+        }
+
+        .service-review-form select,
+        .service-review-form textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #d8cbbf;
+            border-radius: 6px;
+            background: white;
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+
+        .service-review-form textarea {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        .review-submit-btn {
+            padding: 0.75rem 1.2rem;
+            border: none;
+            border-radius: 5px;
+            background: #594337;
+            color: white;
+            font-family: inherit;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .review-submit-btn:hover {
+            background: #38271f;
+        }
+
+        .review-submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .review-feedback-message {
+            font-size: 0.85rem;
+            color: #426b45;
+            margin: 0.3rem 0;
+        }
+
+        @media (max-width: 600px) {
+            .service-review-section {
+                padding: 1rem;
+            }
+
+            .service-review-heading {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="brand-wordmark">
+                Bloomora
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+
+                <a href="index.html" class="nav-link">Home</a>
+
+                <a href="services.html" class="nav-link" aria-current="page">
+                    Explore Services
+                </a>
+
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <a href="proposal.html" class="nav-link">Proposal</a>
+
+                <a href="feedback.html" class="nav-link">Feedback</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="login.html" id="header-auth-link" class="header-cta">
+                    Login / Sign Up
+                </a>
+
+                <button type="button" id="header-logout-btn" class="header-cta is-secondary is-hidden">
+                    Sign Out
+                </button>
+
+                <details class="mobile-nav">
+
+                    <summary aria-label="Open navigation menu">
+                        Menu
+                    </summary>
+
+                    <div class="mobile-drawer">
+
+                        <a href="index.html">Home</a>
+
+                        <a href="services.html" aria-current="page">
+                            Explore Services
+                        </a>
+
+                        <a href="about.html">About Us</a>
+
+                        <a href="proposal.html">Proposal</a>
+
+                        <a href="feedback.html">Feedback</a>
+
+                        <a href="login.html" id="mobile-auth-link" class="drawer-cta">
+                            Login / Sign Up
+                        </a>
+
+                        <button type="button" id="mobile-logout-btn" class="drawer-cta is-hidden">
+                            Sign Out
+                        </button>
+
+                    </div>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero-banner is-compact">
+
+            <img
+                src="images/indian_venue_haveli_1796311469576.jpg"
+                alt="Sunlit Indian heritage courtyard decorated with blush drapes, marigold garlands and brass urlis"
+                class="hero-bg-img"
+            >
+
+            <div class="hero-scrim" aria-hidden="true"></div>
+
+            <div class="container hero-content">
+
+                <a
+                    href="services.html"
+                    class="eyebrow-light"
+                    style="display:inline-block; margin-bottom:1.15rem;"
+                >
+                    &larr; Back to Services
+                </a>
+
+                <div class="hero-stack animate-fade-up">
+
+                    <p class="eyebrow-light">
+                        Bloomora Services · Lovely Spaces Across Pune
+                    </p>
+
+                    <h1 class="display-hero">
+                        Venue
+                    </h1>
+
+                    <p class="hero-lead">
+                        A happy celebration starts with a welcoming space—where sunlight,
+                        shade, seating, and dancing all feel comfortable for every guest.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VENUE SERVICES FROM DATABASE -->
+
+        <section class="container section-pad" id="available-venue-services">
+
+            <div class="section-head">
+
+                <div class="section-head-copy">
+
+                    <h2 class="display-h2">
+                        Venue Services
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div id="venue-services-grid" class="options-grid">
+
+                <p class="card-desc">
+                    Loading available venues...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <section class="container section-pad">
+
+            <div class="section-head">
+
+                <div class="section-head-copy">
+
+                    <p class="eyebrow">Photo Gallery</p>
+
+                    <h2 class="display-h2">
+                        Sample Venue Moods
+                    </h2>
+
+                </div>
+
+                <p class="card-kicker">
+                    Click any photo to view larger · Sample style ideas
+                </p>
+
+            </div>
+
+
+            <div class="gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+
+                <a href="#v-lb-1" class="gallery-tile">
+
+                    <img
+                        src="images/indian_venue_haveli_1796311469576.jpg"
+                        alt="Indian heritage courtyard with blush drapes and marigolds"
+                    >
+
+                    <div class="gallery-overlay">
+
+                        <span class="gallery-caption">
+                            Sunlit Courtyard Mandap
+                        </span>
+
+                        <span class="gallery-sub">
+                            Sample Venue Idea
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <a href="#v-lb-2" class="gallery-tile">
+
+                    <img
+                        src="images/indian_hero_celebration_1796311469171.jpg"
+                        alt="Evening courtyard dinner under warm lights"
+                    >
+
+                    <div class="gallery-overlay">
+
+                        <span class="gallery-caption">
+                            Evening Courtyard Feast
+                        </span>
+
+                        <span class="gallery-sub">
+                            Sample Venue Idea
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+                <a href="#v-lb-3" class="gallery-tile">
+
+                    <img
+                        src="images/service_venue_pavilion_1796310518789.jpg"
+                        alt="Draped outdoor pergola with lanterns"
+                    >
+
+                    <div class="gallery-overlay">
+
+                        <span class="gallery-caption">
+                            Draped Pergola Pavilion
+                        </span>
+
+                        <span class="gallery-sub">
+                            Sample Venue Idea
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM CTA -->
+
+        <section class="container" style="padding-bottom:5rem;">
+
+            <div class="cta-band surface-blush" style="flex-direction:column; align-items:stretch; gap:2rem;">
+
+                <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem;">
+
+                    <div class="section-head-copy">
+
+                        <h2 class="display-h2">
+                            Want Help Picking Your Venue?
+                        </h2>
+
+                        <p class="lead-text" style="font-size:0.9375rem;">
+                            Send us your date and guest count with Venue selected,
+                            or look at our other four services.
+                        </p>
+
+                    </div>
+
+                    <div class="hero-actions">
+
+                        <a href="proposal.html?service=venue" class="btn btn-primary">
+                            Request Proposal &rarr;
+                        </a>
+
+                        <a href="services.html" class="btn btn-outline-ivory">
+                            &larr; Back to Services
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div style="padding-top:1.25rem; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:0.75rem 1.5rem; font-size:0.8125rem; color:var(--ink-muted);">
+
+                    <strong style="color:var(--ink);">
+                        More Services:
+                    </strong>
+
+                    <a href="catering.html" style="text-decoration:underline; text-underline-offset:3px;">
+                        Catering
+                    </a>
+
+                    <a href="decoration.html" style="text-decoration:underline; text-underline-offset:3px;">
+                        Decoration
+                    </a>
+
+                    <a href="art.html" style="text-decoration:underline; text-underline-offset:3px;">
+                        Art
+                    </a>
+
+                    <a href="photography.html" style="text-decoration:underline; text-underline-offset:3px;">
+                        Photography
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- GALLERY LIGHTBOXES -->
+
+    <div id="v-lb-1" class="lightbox">
+
+        <div class="lightbox-box">
+
+            <a href="#" class="lightbox-close" aria-label="Close">
+                &times;
+            </a>
+
+            <img
+                src="images/indian_venue_haveli_1796311469576.jpg"
+                alt="Sunlit Courtyard Mandap"
+            >
+
+            <div class="lightbox-meta">
+
+                <span class="font-serif" style="font-size:1.2rem;">
+                    Sunlit Courtyard Mandap
+                </span>
+
+                <span class="card-kicker">
+                    Sample style photo
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div id="v-lb-2" class="lightbox">
+
+        <div class="lightbox-box">
+
+            <a href="#" class="lightbox-close" aria-label="Close">
+                &times;
+            </a>
+
+            <img
+                src="images/indian_hero_celebration_1796311469171.jpg"
+                alt="Evening Courtyard Feast"
+            >
+
+            <div class="lightbox-meta">
+
+                <span class="font-serif" style="font-size:1.2rem;">
+                    Evening Courtyard Feast
+                </span>
+
+                <span class="card-kicker">
+                    Sample style photo
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div id="v-lb-3" class="lightbox">
+
+        <div class="lightbox-box">
+
+            <a href="#" class="lightbox-close" aria-label="Close">
+                &times;
+            </a>
+
+            <img
+                src="images/service_venue_pavilion_1796310518789.jpg"
+                alt="Draped Pergola Pavilion"
+            >
+
+            <div class="lightbox-meta">
+
+                <span class="font-serif" style="font-size:1.2rem;">
+                    Draped Pergola Pavilion
+                </span>
+
+                <span class="card-kicker">
+                    Sample style photo
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div style="display:flex; flex-direction:column; gap:0.85rem;">
+
+                    <a href="index.html" class="brand-wordmark">
+                        Bloomora
+                    </a>
+
+                    <p class="card-desc" style="max-width:24rem;">
+                        Friendly, colourful, and heartfelt event planning in Pune,
+                        Maharashtra, India—turning your special moments into timeless memories.
+                    </p>
+
+                    <p class="card-kicker">
+                        Pune, Maharashtra, India · Founded by Mehvish Khan
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h2 class="footer-heading">
+                        Navigation
+                    </h2>
+
+                    <ul class="footer-list">
+
+                        <li><a href="index.html">Home</a></li>
+
+                        <li><a href="services.html">Explore Services</a></li>
+
+                        <li><a href="about.html">About Us</a></li>
+
+                        <li><a href="proposal.html">Request Proposal</a></li>
+
+                        <li><a href="feedback.html">Feedback</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div>
+
+                    <h2 class="footer-heading">
+                        Services
+                    </h2>
+
+                    <ul class="footer-list">
+
+                        <li><a href="venue.html">Venue</a></li>
+
+                        <li><a href="catering.html">Catering</a></li>
+
+                        <li><a href="decoration.html">Decoration</a></li>
+
+                        <li><a href="art.html">Art</a></li>
+
+                        <li><a href="photography.html">Photography</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <div>
+
+                    <h2 class="footer-heading">
+                        Client Portal
+                    </h2>
+
+                    <ul class="footer-list">
+
+                        <li><a href="login.html">Login</a></li>
+
+                        <li><a href="signup.html">Create Account</a></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <span>
+                    Bloomora – Event Management System · Pune, Maharashtra, India
+                </span>
+
+                <span>
+                    Photos on this site are sample style ideas; real venues and details
+                    are planned based on your event date.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- USER LOGIN / LOGOUT SCRIPT -->
+
+    <script>
+
+        (function () {
+
+            var name = localStorage.getItem('bloomora_active_name');
+
+            var authLink = document.getElementById('header-auth-link');
+            var logoutBtn = document.getElementById('header-logout-btn');
+
+            var mobAuth = document.getElementById('mobile-auth-link');
+            var mobLogout = document.getElementById('mobile-logout-btn');
+
+            if (name) {
+
+                var first = name.split(' ')[0];
+
+                if (authLink) {
+                    authLink.classList.add('is-hidden');
+                }
+
+                if (logoutBtn) {
+
+                    logoutBtn.textContent = 'Sign Out (' + first + ')';
+                    logoutBtn.classList.remove('is-hidden');
+
+                    logoutBtn.onclick = function () {
+
+                        localStorage.removeItem('bloomora_active_name');
+                        localStorage.removeItem('bloomora_active_email');
+                        localStorage.removeItem('bloomora_active_phone');
+
+                        location.reload();
+
+                    };
+
+                }
+
+                if (mobAuth) {
+                    mobAuth.classList.add('is-hidden');
+                }
+
+                if (mobLogout) {
+
+                    mobLogout.textContent = 'Sign Out (' + first + ')';
+                    mobLogout.classList.remove('is-hidden');
+
+                    mobLogout.onclick = function () {
+
+                        localStorage.removeItem('bloomora_active_name');
+                        localStorage.removeItem('bloomora_active_email');
+                        localStorage.removeItem('bloomora_active_phone');
+
+                        location.reload();
+
+                    };
+
+                }
+
+            }
+
+        })();
+
+    </script>
+
+
+    <!-- LOAD VENUE SERVICES AND CUSTOMER REVIEWS FROM MONGODB -->
+
+    <script>
+
+        (async function loadVenueServices() {
+
+            const container = document.getElementById("venue-services-grid");
+
+            if (!container) {
+                return;
+            }
+
+            try {
+
+                const response = await fetch("http://localhost:5000/api/services");
+
+                if (!response.ok) {
+                    throw new Error("Could not fetch venue services.");
+                }
+
+                const services = await response.json();
+
+                // Only active Venue services
+
+                const venueServices = services.filter(service =>
+                    service.category === "Venue" &&
+                    service.status === "Active"
+                );
+
+
+                // Prevent HTML injection
+
+                function safe(value) {
+
+                    return String(value ?? "").replace(/[&<>"']/g, char => ({
+
+                        "&": "&amp;",
+                        "<": "&lt;",
+                        ">": "&gt;",
+                        '"': "&quot;",
+                        "'": "&#039;"
+
+                    })[char]);
+
+                }
+
+
+                // Generate image URL
+
+                function photoURL(photo) {
+
+                    if (!photo) {
+                        return "";
+                    }
+
+                    if (
+                        photo.startsWith("http://") ||
+                        photo.startsWith("https://")
+                    ) {
+                        return photo;
+                    }
+
+                    return "http://localhost:5000/" + photo.replace(/^\/+/, "");
+
+                }
+
+
+                // Format price in Indian Rupees
+
+                function price(value) {
+
+                    return Number(value || 0).toLocaleString("en-IN", {
+
+                        style: "currency",
+                        currency: "INR",
+                        maximumFractionDigits: 2
+
+                    });
+
+                }
+
+
+                // Show message if no services are available
+
+                if (venueServices.length === 0) {
+
+                    container.innerHTML = `
+                        <p class="card-desc">
+                            No venue services are currently available.
+                            Please check again later.
+                        </p>
+                    `;
+
+                    return;
+
+                }
+
+
+                // Display venue cards
+
+                container.innerHTML = venueServices.map(service => `
+
+                    <article class="option-card">
+
+                        <div class="option-media">
+
+                            ${
+                                service.photo
+
+                                ? `
+                                    <img
+                                        src="${safe(photoURL(service.photo))}"
+                                        alt="${safe(service.serviceName)}"
+                                        loading="lazy"
+                                        onerror="this.style.display='none';"
+                                    >
+                                `
+
+                                : `
+                                    <div style="
+                                        height:220px;
+                                        display:flex;
+                                        align-items:center;
+                                        justify-content:center;
+                                        background:#eee8df;
+                                    ">
+                                        Venue
+                                    </div>
+                                `
+                            }
+
+                        </div>
+
+
+                        <div class="option-content">
+
+                            <div class="option-top">
+
+                                <div class="option-meta-row">
+
+                                    <span class="eyebrow">
+                                        Bloomora Venue
+                                    </span>
+
+                                </div>
+
+
+                                <h3 class="option-title">
+                                    ${safe(service.serviceName)}
+                                </h3>
+
+
+                                <p class="option-desc">
+                                    ${safe(
+                                        service.description ||
+                                        "Contact us for more details about this venue."
+                                    )}
+                                </p>
+
+
+                                <div class="option-specs">
+
+                                    <span>
+                                        <strong>Location:</strong>
+                                        ${safe(service.location || "Available on request")}
+                                    </span>
+
+                                    <span>
+                                        <strong>Capacity:</strong>
+                                        ${
+                                            service.capacity
+                                            ? safe(service.capacity) + " guests"
+                                            : "Contact us for details"
+                                        }
+                                    </span>
+
+                                    <span>
+                                        <strong>Base Price:</strong>
+                                        ${price(service.basePrice)}
+                                    </span>
+
+                                    <span>
+                                        <strong>Advance Deposit:</strong>
+                                        ${price(service.advanceDeposit)}
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- CUSTOMER REVIEWS -->
+
+                            <div class="service-review-section" id="reviews-${safe(service._id)}">
+
+                                <div class="service-review-heading">
+
+                                    <h4>
+                                        Customer Reviews
+                                    </h4>
+
+                                    <span
+                                        class="review-summary"
+                                        id="review-summary-${safe(service._id)}"
+                                    >
+                                        Loading reviews...
+                                    </span>
+
+                                </div>
+
+
+                                <div
+                                    class="review-list"
+                                    id="review-list-${safe(service._id)}"
+                                ></div>
+
+
+                                <div
+                                    class="review-form-area"
+                                    id="review-form-${safe(service._id)}"
+                                >
+
+                                    <p class="review-note">
+                                        Checking review eligibility...
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <a
+                                href="proposal.html?service=venue&option=${encodeURIComponent(service.serviceName || "")}"
+                                class="text-link"
+                            >
+                                Request Proposal &rarr;
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                `).join("");
+
+
+                // Get logged-in user's authentication token
+
+                const getUserToken = () =>
+
+                    localStorage.getItem("bloomora_token") ||
+                    localStorage.getItem("userToken") ||
+                    localStorage.getItem("token") ||
+                    "";
+
+
+                // Load reviews and eligibility
+
+                async function loadServiceReviews(service) {
+
+                    const serviceId = service._id;
+
+                    const summary = document.getElementById(
+                        `review-summary-${serviceId}`
+                    );
+
+                    const list = document.getElementById(
+                        `review-list-${serviceId}`
+                    );
+
+                    const formArea = document.getElementById(
+                        `review-form-${serviceId}`
+                    );
+
+                    if (!summary || !list || !formArea) {
+                        return;
+                    }
+
+
+                    // Fetch public reviews
+
+                    try {
+
+                        const reviewResponse = await fetch(
+                            `http://localhost:5000/api/reviews/${encodeURIComponent(serviceId)}`
+                        );
+
+                        const data = await reviewResponse.json();
+
+                        if (!reviewResponse.ok) {
+                            throw new Error(
+                                data.message || "Could not load reviews."
+                            );
+                        }
+
+                        summary.textContent = data.count
+                            ? `${data.averageRating} / 5 · ${data.count} review(s)`
+                            : "No reviews yet";
+
+
+                        list.innerHTML = data.reviews && data.reviews.length
+
+                            ? data.reviews.map(review => `
+
+                                <div class="review-item">
+
+                                    <strong>
+                                        ${safe(review.name || "Bloomora Customer")}
+                                    </strong>
+
+                                    <span class="review-stars">
+                                        ${"★".repeat(Math.max(0, Math.min(5, Number(review.rating))))}${"☆".repeat(5 - Math.max(0, Math.min(5, Number(review.rating))))}
+                                    </span>
+
+                                    <p>
+                                        ${safe(review.message)}
+                                    </p>
+
+                                </div>
+
+                            `).join("")
+
+                            : `
+                                <p class="review-note">
+                                    Be the first to review this service.
+                                </p>
+                            `;
+
+                    } catch (error) {
+
+                        console.error("Service reviews error:", error);
+
+                        summary.textContent = "Reviews unavailable";
+
+                        list.innerHTML = `
+                            <p class="review-note">
+                                Unable to load reviews right now.
+                            </p>
+                        `;
+
+                    }
+
+
+                    const token = getUserToken();
+
+
+                    // Visitors who are not logged in
+
+                    if (!token) {
+
+                        formArea.innerHTML = `
+                            <p class="review-note">
+
+                                Only customers with a confirmed booking can leave a review.
+
+                                <a href="login.html" style="text-decoration:underline;">
+                                    Log in
+                                </a>
+
+                                to check your eligibility.
+
+                            </p>
+                        `;
+
+                        return;
+
+                    }
+
+
+                    // Check eligibility
+
+                    try {
+
+                        const eligibilityResponse = await fetch(
+
+                            `http://localhost:5000/api/reviews/${encodeURIComponent(serviceId)}/eligibility`,
+
+                            {
+                                headers: {
+                                    "Authorization": `Bearer ${token}`
+                                }
+                            }
+
+                        );
+
+                        const eligibility = await eligibilityResponse.json();
+
+                        if (!eligibilityResponse.ok) {
+                            throw new Error(
+                                eligibility.message || "Could not check eligibility."
+                            );
+                        }
+
+
+                        // Already reviewed
+
+                        if (eligibility.alreadyReviewed) {
+
+                            formArea.innerHTML = `
+                                <p class="review-note">
+                                    Thank you! You have already reviewed this service.
+                                </p>
+                            `;
+
+                            return;
+
+                        }
+
+
+                        // Not eligible
+
+                        if (!eligibility.canReview) {
+
+                            formArea.innerHTML = `
+                                <p class="review-note">
+                                    Only customers with a confirmed booking for this
+                                    service can leave a review.
+                                </p>
+                            `;
+
+                            return;
+
+                        }
+
+
+                        // Review form for eligible customers
+
+                        formArea.innerHTML = `
+
+                            <form
+                                class="service-review-form"
+                                data-service-id="${safe(serviceId)}"
+                            >
+
+                                <label for="review-rating-${safe(serviceId)}">
+                                    Your rating
+                                </label>
+
+                                <select
+                                    id="review-rating-${safe(serviceId)}"
+                                    name="rating"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Select rating
+                                    </option>
+
+                                    <option value="5">
+                                        5 - Excellent
+                                    </option>
+
+                                    <option value="4">
+                                        4 - Very good
+                                    </option>
+
+                                    <option value="3">
+                                        3 - Good
+                                    </option>
+
+                                    <option value="2">
+                                        2 - Fair
+                                    </option>
+
+                                    <option value="1">
+                                        1 - Poor
+                                    </option>
+
+                                </select>
+
+
+                                <label for="review-message-${safe(serviceId)}">
+                                    Your review
+                                </label>
+
+                                <textarea
+                                    id="review-message-${safe(serviceId)}"
+                                    name="message"
+                                    minlength="5"
+                                    required
+                                    placeholder="Share your experience with this service..."
+                                ></textarea>
+
+
+                                <button
+                                    type="submit"
+                                    class="review-submit-btn"
+                                >
+                                    Submit Review
+                                </button>
+
+
+                                <p
+                                    class="review-feedback-message"
+                                    aria-live="polite"
+                                ></p>
+
+                            </form>
+
+                        `;
+
+
+                        const reviewForm = formArea.querySelector("form");
+
+
+                        // Submit review
+
+                        reviewForm.addEventListener("submit", async event => {
+
+                            event.preventDefault();
+
+                            const submitButton = reviewForm.querySelector(
+                                "button[type='submit']"
+                            );
+
+                            const messageElement = reviewForm.querySelector(
+                                ".review-feedback-message"
+                            );
+
+                            const ratingValue =
+                                reviewForm.elements.rating.value;
+
+                            const reviewMessage =
+                                reviewForm.elements.message.value.trim();
+
+
+                            if (!ratingValue || reviewMessage.length < 5) {
+
+                                messageElement.textContent =
+                                    "Please select a rating and enter at least 5 characters.";
+
+                                return;
+
+                            }
+
+
+                            submitButton.disabled = true;
+                            submitButton.textContent = "Submitting...";
+
+
+                            try {
+
+                                const submitResponse = await fetch(
+                                    "http://localhost:5000/api/reviews",
+                                    {
+                                        method: "POST",
+
+                                        headers: {
+                                            "Content-Type": "application/json",
+                                            "Authorization": `Bearer ${token}`
+                                        },
+
+                                        body: JSON.stringify({
+                                            serviceId,
+                                            rating: Number(ratingValue),
+                                            message: reviewMessage
+                                        })
+
+                                    }
+                                );
+
+                                const result = await submitResponse.json();
+
+                                if (!submitResponse.ok) {
+                                    throw new Error(
+                                        result.message || "Review could not be submitted."
+                                    );
+                                }
+
+
+                                messageElement.textContent =
+                                    "Your review has been submitted successfully.";
+
+
+                                // Refresh reviews
+
+                                await loadServiceReviews(service);
+
+                            } catch (error) {
+
+                                messageElement.textContent = error.message;
+
+                                submitButton.disabled = false;
+                                submitButton.textContent = "Submit Review";
+
+                            }
+
+                        });
+
+                    } catch (error) {
+
+                        console.error("Review eligibility error:", error);
+
+                        formArea.innerHTML = `
+                            <p class="review-note">
+                                Unable to check review eligibility.
+                                Please refresh the page.
+                            </p>
+                        `;
+
+                    }
+
+                }
+
+
+                // Load reviews for every venue
+
+                await Promise.all(
+                    venueServices.map(loadServiceReviews)
+                );
+
+
+            } catch (error) {
+
+                console.error("Venue services error:", error);
+
+                container.innerHTML = `
+                    <p class="card-desc">
+                        Unable to load venue services.
+                        Please try again later.
+                    </p>
+                `;
+
+            }
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

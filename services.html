@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Services | Bloomora – Event Management System</title>
+    <meta name="description" content="Explore all five Bloomora services in Pune: Venue, Catering, Decoration, Art, and Photography with multiple joyful Indian celebration options." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link" aria-current="page">Explore Services</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="proposal.html" class="nav-link">Proposal</a>
+          <a href="feedback.html" class="nav-link">Feedback</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="login.html" id="header-auth-link" class="header-cta">Login / Sign Up</a>
+          <button type="button" id="header-logout-btn" class="header-cta is-secondary is-hidden">Sign Out</button>
+
+          <details class="mobile-nav">
+            <summary aria-label="Open navigation menu">Menu</summary>
+            <div class="mobile-drawer">
+              <a href="index.html">Home</a>
+              <a href="services.html" aria-current="page">Explore Services</a>
+              <a href="about.html">About Us</a>
+              <a href="proposal.html">Proposal</a>
+              <a href="feedback.html">Feedback</a>
+              <a href="login.html" id="mobile-auth-link" class="drawer-cta">Login / Sign Up</a>
+              <button type="button" id="mobile-logout-btn" class="drawer-cta is-hidden">Sign Out</button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <input type="radio" id="view-grid" name="service-view" class="view-toggle-radio" checked />
+      <input type="radio" id="view-table" name="service-view" class="view-toggle-radio" />
+
+      <div class="services-container">
+        <section class="surface-champagne section-pad" style="padding-top:3.5rem; padding-bottom:3.5rem;">
+          <div class="container" style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1.5rem;">
+            <div class="section-head-copy animate-fade-up">
+              <p class="eyebrow">Explore Services · Pune, Maharashtra, India</p>
+              <h1 class="display-h1">Five Happy Ways We Plan Your Event</h1>
+              <p class="lead-text" style="font-size:0.9375rem;">
+                Each of our five services has six fun, colourful options inside. Pick any service card or jump straight to an option below!
+              </p>
+            </div>
+
+            <div class="view-tabs" role="group" aria-label="Switch between Grid and Table view">
+              <label for="view-grid" class="view-tab-label">Photo Grid</label>
+              <label for="view-table" class="view-tab-label">Service Table</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 1: 5-Category Editorial Grid -->
+        <section class="container section-pad panel-grid">
+          <div class="bento-5-grid">
+            <!-- 1. Venue -->
+            <article class="service-card">
+              <div>
+                <a href="venue.html" class="card-media">
+                  <img src="images/indian_venue_haveli_1796311469576.jpg" alt="Sunlit Indian heritage courtyard with blush drapes and marigold garlands" />
+                </a>
+                <div class="card-body">
+                  <p class="card-kicker">01. · Spaces Full of Sunshine &amp; Comfort</p>
+                  <h2 class="card-title"><a href="venue.html">Venue</a></h2>
+                  <p class="card-desc">
+                    Find the right setting for your guests—whether you want an open-air garden, a cosy courtyard, a shaded pandal, or a cool indoor hall.
+                  </p>
+                  <div class="suboption-list">
+                    <a href="venue.html#courtyards">Heritage Courtyards</a> ·
+                    <a href="venue.html#gardens">Garden Lawns</a> ·
+                    <a href="venue.html#conservatory">Draped Pandals</a> ·
+                    <a href="venue.html#terraces">Rooftop Lounges</a> ·
+                    <a href="venue.html#banquet">Banquet Halls</a> ·
+                    <a href="venue.html#hillside">Hillside Getaways</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="card-kicker">6 venue options</span>
+                <a href="venue.html" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.75rem;">Explore More &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 2. Catering -->
+            <article class="service-card">
+              <div>
+                <a href="catering.html" class="card-media">
+                  <img src="images/indian_catering_feast_1796311469368.jpg" alt="Smiling Indian guests enjoying samosas, mithai sweets, chutneys, and mango drinks" />
+                </a>
+                <div class="card-body">
+                  <p class="card-kicker">02. · Tasty Indian Feasts &amp; Sweet Treats</p>
+                  <h2 class="card-title"><a href="catering.html">Catering</a></h2>
+                  <p class="card-desc">
+                    Delight everyone with warm Indian meals, chaat counters, plated thalis, grazing tables, morning chai and mithai, and cool mocktails.
+                  </p>
+                  <div class="suboption-list">
+                    <a href="catering.html#plated">Plated Thali Dinners</a> ·
+                    <a href="catering.html#grazing">Grazing Tables</a> ·
+                    <a href="catering.html#regional">Regional Buffets</a> ·
+                    <a href="catering.html#stations">Live Chaat Counters</a> ·
+                    <a href="catering.html#hightea">Morning Chai &amp; Mithai</a> ·
+                    <a href="catering.html#beverages">Mocktail Bars</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="card-kicker">6 food options</span>
+                <a href="catering.html" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.75rem;">Explore More &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 3. Decoration -->
+            <article class="service-card">
+              <div>
+                <a href="decoration.html" class="card-media">
+                  <img src="images/indian_decoration_floral_1796311468586.jpg" alt="Blush pink roses, white mogra jasmine strings, brass bells, and glowing diyas" />
+                </a>
+                <div class="card-body">
+                  <p class="card-kicker">03. · Flowers, Fabrics &amp; Warm Diyas</p>
+                  <h2 class="card-title"><a href="decoration.html">Decoration</a></h2>
+                  <p class="card-desc">
+                    Fresh pink roses, fragrant mogra jasmine, bright marigolds, brass diyas, mandap arches, and pretty seating corners.
+                  </p>
+                  <div class="suboption-list">
+                    <a href="decoration.html#blush">Blush Roses</a> ·
+                    <a href="decoration.html#sage">Sage &amp; Greens</a> ·
+                    <a href="decoration.html#candlelight">Diyas &amp; Candles</a> ·
+                    <a href="decoration.html#archways">Mandap Arches</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="card-kicker">6 decor themes</span>
+                <a href="decoration.html" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.75rem;">Explore More &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 4. Art -->
+            <article class="service-card">
+              <div>
+                <a href="art.html" class="card-media">
+                  <img src="images/indian_art_mehendi_1796311469627.jpg" alt="Hand-painted Hindi and English welcome board with marigolds and handmade cards" />
+                </a>
+                <div class="card-body">
+                  <p class="card-kicker">04. · Welcome Boards, Cards &amp; Gifts</p>
+                  <h2 class="card-title"><a href="art.html">Art</a></h2>
+                  <p class="card-desc">
+                    Hand-painted Namaste welcome boards, pretty paper invites, live guest sketching corners, blessing books, and return gifts.
+                  </p>
+                  <div class="suboption-list">
+                    <a href="art.html#stationery">Handmade Cards</a> ·
+                    <a href="art.html#calligraphy">Welcome Boards</a> ·
+                    <a href="art.html#portraits">Live Sketching</a> ·
+                    <a href="art.html#favours">Return Gifts</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="card-kicker">6 art options</span>
+                <a href="art.html" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.75rem;">Explore More &rarr;</a>
+              </div>
+            </article>
+
+            <!-- 5. Photography -->
+            <article class="service-card">
+              <div>
+                <a href="photography.html" class="card-media">
+                  <img src="images/indian_photography_sangeet_1796311469428.jpg" alt="Joyful Indian couple and family throwing pink rose petals during a sunny Haldi ceremony" />
+                </a>
+                <div class="card-body">
+                  <p class="card-kicker">05. · Candid Laughs &amp; Family Photos</p>
+                  <h2 class="card-title"><a href="photography.html">Photography</a></h2>
+                  <p class="card-desc">
+                    Real candid smiles, golden sunset couple shots, Haldi &amp; Sangeet fun, decor detail clicks, and printed family photo books.
+                  </p>
+                  <div class="suboption-list">
+                    <a href="photography.html#candid">Candid Clicks</a> ·
+                    <a href="photography.html#portraits">Sunset Portraits</a> ·
+                    <a href="photography.html#pre-event">Pre-Wedding</a> ·
+                    <a href="photography.html#albums">Photo Books</a>
+                  </div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span class="card-kicker">6 photo styles</span>
+                <a href="photography.html" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.75rem;">Explore More &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Panel 2: Full Five-Category Interactive Table View -->
+        <section class="container section-pad panel-table">
+          <div class="table-wrap">
+            <table class="bloomora-table">
+              <thead>
+                <tr>
+                  <th scope="col">No.</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">What It Covers</th>
+                  <th scope="col">Options Inside</th>
+                  <th scope="col" style="text-align:right;">Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">01.</td>
+                  <td>
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      <div class="table-thumb"><img src="images/indian_venue_haveli_1796311469576.jpg" alt="Indian heritage courtyard venue" /></div>
+                      <div>
+                        <a href="venue.html" class="font-serif" style="font-size:1.35rem; font-weight:600; color:var(--ink);">Venue</a>
+                        <div class="card-kicker">Spaces &amp; Seating</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Finding a welcoming venue in Pune with smooth seating, shade, and room for everyone.</td>
+                  <td>Heritage Courtyards · Garden Lawns · Draped Pandals · Rooftop Lounges · Banquet Halls · Hillside Getaways</td>
+                  <td style="text-align:right;"><a href="venue.html" class="btn btn-primary" style="padding:0.45rem 0.9rem; font-size:0.75rem;">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">02.</td>
+                  <td>
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      <div class="table-thumb"><img src="images/indian_catering_feast_1796311469368.jpg" alt="Indian festive food table" /></div>
+                      <div>
+                        <a href="catering.html" class="font-serif" style="font-size:1.35rem; font-weight:600; color:var(--ink);">Catering</a>
+                        <div class="card-kicker">Meals &amp; Drinks</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Planning yummy Indian meals, neat serving tables, and warm hospitality for your guests.</td>
+                  <td>Plated Thali Dinners · Grazing Tables · Regional Buffets · Live Chaat Counters · Morning Chai &amp; Mithai · Mocktail Bars</td>
+                  <td style="text-align:right;"><a href="catering.html" class="btn btn-primary" style="padding:0.45rem 0.9rem; font-size:0.75rem;">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">03.</td>
+                  <td>
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      <div class="table-thumb"><img src="images/indian_decoration_floral_1796311468586.jpg" alt="Indian floral and diya decor" /></div>
+                      <div>
+                        <a href="decoration.html" class="font-serif" style="font-size:1.35rem; font-weight:600; color:var(--ink);">Decoration</a>
+                        <div class="card-kicker">Flowers &amp; Lights</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Fresh roses, mogra, marigolds, soft drapes, mandap frames, and glowing brass diyas.</td>
+                  <td>Blush Garden Romance · Sage &amp; Greens · Diyas &amp; Candles · Mandap Arches · Courtyard Drapes · Lounge Corners</td>
+                  <td style="text-align:right;"><a href="decoration.html" class="btn btn-primary" style="padding:0.45rem 0.9rem; font-size:0.75rem;">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">04.</td>
+                  <td>
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      <div class="table-thumb"><img src="images/indian_art_mehendi_1796311469627.jpg" alt="Indian welcome board and handmade cards" /></div>
+                      <div>
+                        <a href="art.html" class="font-serif" style="font-size:1.35rem; font-weight:600; color:var(--ink);">Art</a>
+                        <div class="card-kicker">Cards &amp; Gifts</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Namaste welcome boards, handmade paper invites, live guest sketching, and return gifts.</td>
+                  <td>Handmade Cards · Welcome Boards · Family Crests · Live Guest Sketching · Blessing Books · Return Gifts</td>
+                  <td style="text-align:right;"><a href="art.html" class="btn btn-primary" style="padding:0.45rem 0.9rem; font-size:0.75rem;">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">05.</td>
+                  <td>
+                    <div style="display:flex; align-items:center; gap:0.85rem;">
+                      <div class="table-thumb"><img src="images/indian_photography_sangeet_1796311469428.jpg" alt="Happy Indian celebration photography" /></div>
+                      <div>
+                        <a href="photography.html" class="font-serif" style="font-size:1.35rem; font-weight:600; color:var(--ink);">Photography</a>
+                        <div class="card-kicker">Memories &amp; Albums</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Natural candid photos, sunset couple shots, ritual memories, and printed albums.</td>
+                  <td>Candid Photos · Sunset Portraits · Pre-Wedding Stories · Decor &amp; Detail Shots · Warm Film Look · Printed Albums</td>
+                  <td style="text-align:right;"><a href="photography.html" class="btn btn-primary" style="padding:0.45rem 0.9rem; font-size:0.75rem;">Explore More &rarr;</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Persistent Reference Overview Table below Grid -->
+        <section class="container panel-grid" style="padding-bottom:5rem;">
+          <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+            <div>
+              <p class="eyebrow">Quick Summary</p>
+              <h2 class="display-h2" style="margin-top:0.25rem;">Five-Category Service Overview Table</h2>
+            </div>
+            <p class="card-kicker">Photos are sample style ideas; actual dates and venues in Pune are confirmed when you book.</p>
+          </div>
+          <div class="table-wrap">
+            <table class="bloomora-table">
+              <thead>
+                <tr>
+                  <th scope="col">No.</th>
+                  <th scope="col">Service</th>
+                  <th scope="col">6 Options Inside</th>
+                  <th scope="col">Great For</th>
+                  <th scope="col" style="text-align:right;">Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">01.</td>
+                  <td class="font-serif" style="font-size:1.2rem; font-weight:600; color:var(--ink);">Venue</td>
+                  <td>Courtyards · Garden Lawns · Draped Pandals · Rooftop Lounges · Banquet Halls · Hillside Getaways</td>
+                  <td>Haldi, Mehendi, Shaadi, Receptions &amp; Family Dinners</td>
+                  <td style="text-align:right;"><a href="venue.html" class="text-link">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">02.</td>
+                  <td class="font-serif" style="font-size:1.2rem; font-weight:600; color:var(--ink);">Catering</td>
+                  <td>Plated Thali Dinners · Grazing Tables · Regional Buffets · Live Chaat Counters · Morning Chai &amp; Mithai · Mocktail Bars</td>
+                  <td>Sit-down dinners, lively Sangeets &amp; morning pujas</td>
+                  <td style="text-align:right;"><a href="catering.html" class="text-link">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">03.</td>
+                  <td class="font-serif" style="font-size:1.2rem; font-weight:600; color:var(--ink);">Decoration</td>
+                  <td>Blush Roses · Sage &amp; Greens · Diyas &amp; Candles · Mandap Arches · Courtyard Drapes · Lounge Corners</td>
+                  <td>Mandap stages, entrance doors &amp; dining tables</td>
+                  <td style="text-align:right;"><a href="decoration.html" class="text-link">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">04.</td>
+                  <td class="font-serif" style="font-size:1.2rem; font-weight:600; color:var(--ink);">Art</td>
+                  <td>Handmade Cards · Welcome Boards · Family Crests · Live Sketching · Blessing Books · Return Gifts</td>
+                  <td>Guest welcomes, cute table menus &amp; happy souvenirs</td>
+                  <td style="text-align:right;"><a href="art.html" class="text-link">Explore More &rarr;</a></td>
+                </tr>
+                <tr>
+                  <td class="tabular-nums" style="color:var(--gold); font-weight:600;">05.</td>
+                  <td class="font-serif" style="font-size:1.2rem; font-weight:600; color:var(--ink);">Photography</td>
+                  <td>Candid Clicks · Sunset Portraits · Pre-Wedding · Detail Shots · Warm Film Look · Printed Albums</td>
+                  <td>Wedding days, engagement parties &amp; family albums</td>
+                  <td style="text-align:right;"><a href="photography.html" class="text-link">Explore More &rarr;</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div style="display:flex; flex-direction:column; gap:0.85rem;">
+            <a href="index.html" class="brand-wordmark">Bloomora</a>
+            <p class="card-desc" style="max-width:24rem;">Friendly, colourful, and heartfelt event planning in Pune, Maharashtra, India—turning your special moments into timeless memories.</p>
+            <p class="card-kicker">Pune, Maharashtra, India · Founded by Mehvish Khan</p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Navigation</h2>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Explore Services</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="proposal.html">Request Proposal</a></li>
+              <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Services</h2>
+            <ul class="footer-list">
+              <li><a href="venue.html">Venue</a></li>
+              <li><a href="catering.html">Catering</a></li>
+              <li><a href="decoration.html">Decoration</a></li>
+              <li><a href="art.html">Art</a></li>
+              <li><a href="photography.html">Photography</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Client Portal</h2>
+            <ul class="footer-list">
+              <li><a href="login.html">Login</a></li>
+              <li><a href="signup.html">Create Account</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Bloomora – Event Management System · Pune, Maharashtra, India</span>
+          <span>Photos on this site are sample style ideas; real venues and details are planned based on your event date.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var name = localStorage.getItem('bloomora_active_name');
+        var authLink = document.getElementById('header-auth-link');
+        var logoutBtn = document.getElementById('header-logout-btn');
+        var mobAuth = document.getElementById('mobile-auth-link');
+        var mobLogout = document.getElementById('mobile-logout-btn');
+        if (name) {
+          var first = name.split(' ')[0];
+          if (authLink) authLink.classList.add('is-hidden');
+          if (logoutBtn) {
+            logoutBtn.textContent = 'Sign Out (' + first + ')';
+            logoutBtn.classList.remove('is-hidden');
+            logoutBtn.onclick = function () {
+              localStorage.removeItem('bloomora_active_name');
+              localStorage.removeItem('bloomora_active_email');
+              localStorage.removeItem('bloomora_active_phone');
+              location.reload();
+            };
+          }
+          if (mobAuth) mobAuth.classList.add('is-hidden');
+          if (mobLogout) {
+            mobLogout.textContent = 'Sign Out (' + first + ')';
+            mobLogout.classList.remove('is-hidden');
+            mobLogout.onclick = function () {
+              localStorage.removeItem('bloomora_active_name');
+              localStorage.removeItem('bloomora_active_email');
+              localStorage.removeItem('bloomora_active_phone');
+              location.reload();
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

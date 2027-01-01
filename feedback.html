@@ -1,0 +1,358 @@
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client Feedback | Bloomora – Event Management System</title>
+    <meta name="description" content="Share your celebration experience and warm feedback with Bloomora in Pune." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Bloomora</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Explore Services</a>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="proposal.html" class="nav-link">Proposal</a>
+          <a href="feedback.html" class="nav-link" aria-current="page">Feedback</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="login.html" id="header-auth-link" class="header-cta">Login / Sign Up</a>
+          <button type="button" id="header-logout-btn" class="header-cta is-secondary is-hidden">Sign Out</button>
+
+          <details class="mobile-nav">
+            <summary aria-label="Open navigation menu">Menu</summary>
+            <div class="mobile-drawer">
+              <a href="index.html">Home</a>
+              <a href="services.html">Explore Services</a>
+              <a href="about.html">About Us</a>
+              <a href="proposal.html">Proposal</a>
+              <a href="feedback.html" aria-current="page">Feedback</a>
+              <a href="login.html" id="mobile-auth-link" class="drawer-cta">Login / Sign Up</a>
+              <button type="button" id="mobile-logout-btn" class="drawer-cta is-hidden">Sign Out</button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Logged-Out Gate Prompt -->
+      <section id="feedback-gate" class="gate-wrap">
+        <div class="gate-card animate-fade-up">
+          <div class="gate-icon" aria-hidden="true">&#128274;</div>
+          <p class="eyebrow">Please Log In First</p>
+          <h1 class="display-h2">Log In to Share Your Feedback</h1>
+          <p class="lead-text" style="font-size:0.9375rem;">
+            Only logged-in members can leave feedback here. Please log in or create an account to share your thoughts with us!
+          </p>
+          <div class="hero-actions" style="justify-content:center;">
+            <a href="login.html?redirect=%2Ffeedback.html" class="btn btn-primary">Log In to Continue</a>
+            <a href="signup.html?redirect=%2Ffeedback.html" class="btn btn-secondary">Create an Account</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Logged-In Feedback Form -->
+      <section id="feedback-content" class="container section-pad is-hidden" style="max-width:48rem;">
+        <div style="display:flex; flex-direction:column; gap:0.75rem; margin-bottom:2.25rem;">
+          <p class="eyebrow">Your Thoughts · Pune, Maharashtra</p>
+          <h1 class="display-h1">Share Your Feedback</h1>
+          <p class="lead-text">
+            We love hearing how your celebration went and how we can make future events even happier!
+          </p>
+        </div>
+
+        <div id="feedback-confirmation" class="gate-card is-hidden">
+          <p class="eyebrow">Thank You!</p>
+          <h2 class="display-h2">Your feedback has been saved</h2>
+          <p id="feedback-confirm-text" class="lead-text" style="font-size:0.9375rem;"></p>
+          <div class="hero-actions" style="justify-content:center;">
+            <button type="button" id="another-feedback-btn" class="btn btn-primary">Write Another Note</button>
+            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+          </div>
+        </div>
+
+        <form id="feedback-form" novalidate style="background-color:var(--ivory); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2rem; display:flex; flex-direction:column; gap:1.35rem;">
+
+          <div id="feedback-error" class="alert-box alert-error is-hidden" role="alert"></div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="fb-name">Name</label>
+              <input id="fb-name" class="input" type="text" readonly />
+            </div>
+
+            <div class="field">
+              <label for="fb-email">Email</label>
+              <input id="fb-email" class="input" type="email" readonly />
+            </div>
+          </div>
+
+          <fieldset style="border:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.5rem;">
+            <legend class="field-legend">Overall Experience</legend>
+
+            <div class="star-rating">
+              <input type="radio" id="star-5" name="rating" value="5" checked />
+              <label for="star-5" title="5 stars">&#9733;</label>
+
+              <input type="radio" id="star-4" name="rating" value="4" />
+              <label for="star-4" title="4 stars">&#9733;</label>
+
+              <input type="radio" id="star-3" name="rating" value="3" />
+              <label for="star-3" title="3 stars">&#9733;</label>
+
+              <input type="radio" id="star-2" name="rating" value="2" />
+              <label for="star-2" title="2 stars">&#9733;</label>
+
+              <input type="radio" id="star-1" name="rating" value="1" />
+              <label for="star-1" title="1 star">&#9733;</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="fb-message">Feedback Message</label>
+            <textarea
+              id="fb-message"
+              class="textarea"
+              rows="5"
+              required
+              placeholder="Tell us what you liked or any ideas you want to share..."
+            ></textarea>
+          </div>
+
+          <div>
+            <button type="submit" id="feedback-submit-btn" class="btn btn-primary">
+              Submit Feedback
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div style="display:flex; flex-direction:column; gap:0.85rem;">
+            <a href="index.html" class="brand-wordmark">Bloomora</a>
+            <p class="card-desc" style="max-width:24rem;">
+              Friendly, colourful, and heartfelt event planning in Pune, Maharashtra, India—turning your special moments into timeless memories.
+            </p>
+            <p class="card-kicker">Pune, Maharashtra, India · Founded by Mehvish Khan</p>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Navigation</h2>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Explore Services</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="proposal.html">Request Proposal</a></li>
+              <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Services</h2>
+            <ul class="footer-list">
+              <li><a href="venue.html">Venue</a></li>
+              <li><a href="catering.html">Catering</a></li>
+              <li><a href="decoration.html">Decoration</a></li>
+              <li><a href="art.html">Art</a></li>
+              <li><a href="photography.html">Photography</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Client Portal</h2>
+            <ul class="footer-list">
+              <li><a href="login.html">Login</a></li>
+              <li><a href="signup.html">Create Account</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Bloomora – Event Management System · Pune, Maharashtra, India</span>
+          <span>Photos on this site are sample style ideas; real venues and details are planned based on your event date.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const API_URL = 'http://localhost:5000';
+
+        const activeName = localStorage.getItem('bloomora_active_name');
+        const activeEmail = localStorage.getItem('bloomora_active_email') || '';
+        const userToken = localStorage.getItem('userToken');
+
+        const feedbackGate = document.getElementById('feedback-gate');
+        const feedbackContent = document.getElementById('feedback-content');
+
+        const authLink = document.getElementById('header-auth-link');
+        const logoutBtn = document.getElementById('header-logout-btn');
+        const mobAuth = document.getElementById('mobile-auth-link');
+        const mobLogout = document.getElementById('mobile-logout-btn');
+
+        // LOGOUT FUNCTION
+        function logoutUser() {
+          localStorage.removeItem('bloomora_active_name');
+          localStorage.removeItem('bloomora_active_email');
+          localStorage.removeItem('bloomora_active_phone');
+          localStorage.removeItem('userToken');
+
+          location.reload();
+        }
+
+        // SHOW LOGIN GATE IF USER IS NOT LOGGED IN
+        if (!activeName || !userToken) {
+          feedbackGate.classList.remove('is-hidden');
+          feedbackContent.classList.add('is-hidden');
+          return;
+        }
+
+        // HEADER LOGIN / LOGOUT
+        const firstName = activeName.split(' ')[0];
+
+        if (authLink) {
+          authLink.classList.add('is-hidden');
+        }
+
+        if (logoutBtn) {
+          logoutBtn.textContent = 'Sign Out (' + firstName + ')';
+          logoutBtn.classList.remove('is-hidden');
+          logoutBtn.addEventListener('click', logoutUser);
+        }
+
+        if (mobAuth) {
+          mobAuth.classList.add('is-hidden');
+        }
+
+        if (mobLogout) {
+          mobLogout.textContent = 'Sign Out (' + firstName + ')';
+          mobLogout.classList.remove('is-hidden');
+          mobLogout.addEventListener('click', logoutUser);
+        }
+
+        // SHOW FEEDBACK FORM
+        feedbackGate.classList.add('is-hidden');
+        feedbackContent.classList.remove('is-hidden');
+
+        document.getElementById('fb-name').value = activeName;
+        document.getElementById('fb-email').value = activeEmail;
+
+        const form = document.getElementById('feedback-form');
+        const errorBox = document.getElementById('feedback-error');
+        const confirmationBox = document.getElementById('feedback-confirmation');
+        const confirmText = document.getElementById('feedback-confirm-text');
+        const messageField = document.getElementById('fb-message');
+        const submitButton = document.getElementById('feedback-submit-btn');
+
+        // SUBMIT FEEDBACK TO BACKEND
+        form.addEventListener('submit', async function (event) {
+          event.preventDefault();
+
+          errorBox.textContent = '';
+          errorBox.classList.add('is-hidden');
+
+          const message = messageField.value.trim();
+
+          const selectedStar = document.querySelector(
+            'input[name="rating"]:checked'
+          );
+
+          const rating = selectedStar
+            ? Number(selectedStar.value)
+            : 5;
+
+          if (!message || message.length < 6) {
+            errorBox.textContent =
+              'Please write a feedback message containing at least 6 characters.';
+
+            errorBox.classList.remove('is-hidden');
+            return;
+          }
+
+          if (rating < 1 || rating > 5) {
+            errorBox.textContent = 'Please select a valid rating.';
+            errorBox.classList.remove('is-hidden');
+            return;
+          }
+
+          submitButton.disabled = true;
+          submitButton.textContent = 'Submitting...';
+
+          try {
+            const response = await fetch(API_URL + '/api/feedback', {
+              method: 'POST',
+
+              headers: {
+                'Content-Type': 'application/json',
+                'Authorization': 'Bearer ' + userToken
+              },
+
+              body: JSON.stringify({
+                rating: rating,
+                message: message
+              })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(
+                data.message || 'Unable to submit feedback.'
+              );
+            }
+
+            // SHOW SUCCESS ONLY AFTER DATABASE SAVE
+            confirmText.textContent =
+              data.message ||
+              'Thank you! Your feedback has been submitted successfully.';
+
+            form.classList.add('is-hidden');
+            confirmationBox.classList.remove('is-hidden');
+
+          } catch (error) {
+            console.error('Feedback Submission Error:', error);
+
+            errorBox.textContent =
+              error.message ||
+              'Something went wrong. Please try again.';
+
+            errorBox.classList.remove('is-hidden');
+
+          } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = 'Submit Feedback';
+          }
+        });
+
+        // WRITE ANOTHER FEEDBACK
+        document.getElementById('another-feedback-btn')
+          .addEventListener('click', function () {
+            messageField.value = '';
+
+            document.getElementById('star-5').checked = true;
+
+            errorBox.textContent = '';
+            errorBox.classList.add('is-hidden');
+
+            confirmationBox.classList.add('is-hidden');
+            form.classList.remove('is-hidden');
+          });
+
+      })();
+    </script>
+  </body>
+</html>

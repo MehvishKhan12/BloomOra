@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BloomOra | About Us</title>
+    <meta
+      name="description"
+      content="Discover BloomOra's story, mission, vision, core values, and creative leadership crafting bespoke celebrations across India."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-ivory: #faf6f2;
+        --bg-paper: #ffffff;
+        --bg-blush: #f5ece8;
+        --bg-hero: #261b18;
+        --ink: #241d1d;
+        --ink-muted: #6b5e5b;
+        --ink-subtle: #8c7d79;
+        --rose: #b56b70;
+        --rose-hover: #9f585d;
+        --rose-light: #e5a5a7;
+        --line: rgba(36, 29, 29, 0.12);
+        --line-btn: rgba(36, 29, 29, 0.24);
+        --font-display: "Cormorant Garamond", Georgia, serif;
+        --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background: var(--bg-ivory);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.65;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg-ivory);
+        color: var(--ink);
+        font-size: 16px;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--rose);
+        outline-offset: 3px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1220px;
+        margin-inline: auto;
+        padding-inline: 28px;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(250, 246, 242, 0.96);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        min-height: 76px;
+      }
+
+      .brand-lockup {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .brand-petal {
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+      }
+
+      .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1;
+      }
+
+      .brand-name {
+        font-family: var(--font-display);
+        font-size: 1.85rem;
+        font-weight: 700;
+        color: var(--ink);
+        white-space: nowrap;
+      }
+
+      .brand-name span {
+        color: var(--rose);
+      }
+
+      .brand-tagline {
+        margin-top: 4px;
+        font-size: 0.62rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--ink-subtle);
+        white-space: nowrap;
+      }
+
+      .btn-header-reserve {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 44px;
+        padding: 10px 22px;
+        border: 1px solid var(--line-btn);
+        background: transparent;
+        color: var(--ink);
+        font-size: 0.85rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+      }
+
+      .btn-header-reserve:hover {
+        border-color: var(--rose);
+        background: var(--rose);
+        color: #ffffff;
+      }
+
+      /* Hero Banner */
+      .hero-banner {
+        position: relative;
+        min-height: 500px;
+        display: flex;
+        align-items: center;
+        background: var(--bg-hero);
+        color: #ffffff;
+        overflow: hidden;
+      }
+
+      .hero-bg-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.42;
+      }
+
+      .hero-scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          rgba(28, 20, 18, 0.92) 0%,
+          rgba(38, 26, 23, 0.74) 55%,
+          rgba(38, 26, 23, 0.44) 100%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        padding-block: 68px;
+        max-width: 680px;
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        margin: 0 0 20px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .hero-eyebrow::before,
+      .hero-eyebrow::after {
+        content: "";
+        width: 28px;
+        height: 1px;
+        background: rgba(229, 165, 167, 0.65);
+      }
+
+      .hero-title {
+        font-family: var(--font-display);
+        font-size: clamp(3rem, 5.2vw, 4.65rem);
+        font-weight: 600;
+        line-height: 1.02;
+        margin: 0 0 20px;
+        text-wrap: balance;
+      }
+
+      .hero-title em {
+        display: block;
+        font-style: italic;
+        font-weight: 500;
+        color: var(--rose-light);
+      }
+
+      .hero-subtitle {
+        margin: 0 0 30px;
+        font-size: 1.02rem;
+        color: rgba(255, 255, 255, 0.84);
+        max-width: 54ch;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .btn-rose-solid {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 12px 26px;
+        background: var(--rose);
+        color: #ffffff;
+        font-size: 0.875rem;
+        font-weight: 600;
+        border: 1px solid var(--rose);
+        white-space: nowrap;
+        transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+      }
+
+      .btn-rose-solid:hover {
+        background: var(--rose-hover);
+        border-color: var(--rose-hover);
+      }
+
+      .link-underlined {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding-bottom: 6px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #ffffff;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+        white-space: nowrap;
+      }
+
+      .link-underlined:hover {
+        color: var(--rose-light);
+        border-color: var(--rose-light);
+      }
+
+      .hero-side-note {
+        position: absolute;
+        right: 26px;
+        top: 50%;
+        transform: translateY(-50%) rotate(90deg);
+        z-index: 2;
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.55);
+        white-space: nowrap;
+      }
+
+      /* Brand Story Split */
+      .story-section {
+        padding-block: 76px;
+      }
+
+      .story-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 48px;
+        align-items: stretch;
+      }
+
+      .section-kicker {
+        margin: 0 0 8px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--rose);
+      }
+
+      .section-title {
+        margin: 0 0 18px;
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 3.2vw, 2.85rem);
+        font-weight: 600;
+        line-height: 1.12;
+        text-wrap: balance;
+        color: var(--ink);
+      }
+
+      .story-copy p {
+        margin: 0 0 16px;
+        color: var(--ink-muted);
+        font-size: 0.98rem;
+        max-width: 60ch;
+      }
+
+      .story-signature {
+        margin-top: 26px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 28px;
+      }
+
+      .sig-block strong {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .sig-block span {
+        font-size: 0.8rem;
+        color: var(--ink-subtle);
+      }
+
+      .story-media {
+        border: 1px solid var(--line);
+        background: linear-gradient(135deg, #efe2de, #dfd0cc);
+        overflow: hidden;
+        min-height: 380px;
+      }
+
+      .story-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* Benchmarks Strip */
+      .stats-strip {
+        margin-top: 44px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+
+      .stat-card {
+        background: var(--bg-paper);
+        border: 1px solid var(--line);
+        padding: 22px 24px;
+      }
+
+      .stat-num {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 2.3rem;
+        font-weight: 600;
+        line-height: 1.05;
+        color: var(--rose);
+        margin-bottom: 6px;
+      }
+
+      .stat-label {
+        font-size: 0.84rem;
+        color: var(--ink-muted);
+      }
+
+      /* Mission & Vision */
+      .purpose-section {
+        padding-block: 68px;
+        background: var(--bg-blush);
+        border-block: 1px solid var(--line);
+      }
+
+      .purpose-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+      }
+
+      .purpose-card {
+        background: var(--bg-paper);
+        border: 1px solid var(--line);
+        padding: 36px;
+      }
+
+      .purpose-index {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--rose);
+        margin: 0 0 8px;
+      }
+
+      .purpose-title {
+        font-family: var(--font-display);
+        font-size: 2rem;
+        font-weight: 600;
+        margin: 0 0 14px;
+        color: var(--ink);
+      }
+
+      .purpose-card p {
+        margin: 0;
+        color: var(--ink-muted);
+        font-size: 0.96rem;
+      }
+
+      /* Values & Leadership */
+      .values-section {
+        padding-block: 72px 48px;
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 28px;
+      }
+
+      .value-card {
+        background: var(--bg-paper);
+        border: 1px solid var(--line);
+        padding: 28px;
+      }
+
+      .value-title {
+        font-family: var(--font-display);
+        font-size: 1.55rem;
+        font-weight: 600;
+        margin: 0 0 10px;
+        color: var(--ink);
+      }
+
+      .value-card p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--ink-muted);
+      }
+
+      .team-section {
+        padding-block: 36px 76px;
+      }
+
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 28px;
+      }
+
+      .team-card {
+        background: var(--bg-paper);
+        border: 1px solid var(--line);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .team-monogram {
+        width: 56px;
+        height: 56px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-blush);
+        border: 1px solid var(--line);
+        font-family: var(--font-display);
+        font-size: 1.45rem;
+        font-weight: 600;
+        color: var(--rose);
+        margin-bottom: 18px;
+      }
+
+      .team-name {
+        font-family: var(--font-display);
+        font-size: 1.6rem;
+        font-weight: 600;
+        margin: 0 0 4px;
+        color: var(--ink);
+      }
+
+      .team-role {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--rose);
+        margin: 0 0 12px;
+      }
+
+      .team-bio {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--ink-muted);
+      }
+
+      /* Why BloomOra CTA Band */
+      .cta-section {
+        padding-block: 64px;
+        background: var(--bg-hero);
+        color: #ffffff;
+      }
+
+      .cta-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .cta-copy {
+        max-width: 620px;
+      }
+
+      .cta-copy .section-title {
+        color: #ffffff;
+        margin-bottom: 10px;
+      }
+
+      .cta-copy p {
+        margin: 0;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.98rem;
+      }
+
+      /* Footer */
+      .site-footer {
+        background: var(--bg-paper);
+        border-top: 1px solid var(--line);
+        padding-block: 28px;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        font-size: 0.85rem;
+        color: var(--ink-subtle);
+      }
+
+      @media (max-width: 1024px) {
+        .story-grid,
+        .purpose-grid {
+          grid-template-columns: 1fr;
+        }
+        .values-grid,
+        .team-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .stats-strip {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .hero-side-note {
+          display: none;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .container {
+          padding-inline: 18px;
+        }
+        .brand-name {
+          font-size: 1.45rem;
+        }
+        .brand-tagline {
+          font-size: 0.54rem;
+          letter-spacing: 0.14em;
+        }
+        .btn-header-reserve {
+          padding: 8px 14px;
+          font-size: 0.78rem;
+        }
+        .values-grid,
+        .team-grid,
+        .stats-strip {
+          grid-template-columns: 1fr;
+        }
+        .purpose-card {
+          padding: 24px 20px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="BloomOra Home">
+          <svg class="brand-petal" viewBox="0 0 40 40" aria-hidden="true">
+            <g fill="#b56b70">
+              <circle cx="20" cy="11" r="6" />
+              <circle cx="28.5" cy="17.2" r="6" />
+              <circle cx="25.2" cy="27.2" r="6" />
+              <circle cx="14.8" cy="27.2" r="6" />
+              <circle cx="11.5" cy="17.2" r="6" />
+            </g>
+            <circle cx="20" cy="20" r="4.2" fill="#faf6f2" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Bloom<span>Ora</span></span>
+            <span class="brand-tagline">Events · Moments · Memories</span>
+          </span>
+        </a>
+
+        <a href="#why-bloomora" class="btn-header-reserve">
+          <span>Reserve Proposal</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-banner">
+        <img
+          class="hero-bg-image"
+          src="/src/assets/images/hero_indian_palace_wedding_1796062258805.jpg"
+          alt="Heritage courtyard celebration framed in warm evening candlelight"
+          referrerpolicy="no-referrer"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <p class="hero-eyebrow">About BloomOra</p>
+          <h1 class="hero-title">
+            Crafting Moments
+            <em>Meant to Stay.</em>
+          </h1>
+          <p class="hero-subtitle">
+            Founded in Mumbai in 2018, BloomOra is an event design and production house uniting
+            heritage Indian hospitality, spatial architecture, and calm, transparent execution.
+          </p>
+          <div class="hero-actions">
+            <a href="#our-story" class="btn-rose-solid">
+              <span>Read Our Story</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#leadership" class="link-underlined">
+              <span>Meet the Studio Team</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-side-note" aria-hidden="true">
+          Curated With Love · Celebrated Forever
+        </div>
+      </section>
+
+      <section id="our-story" class="story-section">
+        <div class="container">
+          <div class="story-grid">
+            <div class="story-copy">
+              <p class="section-kicker">Our Heritage &amp; Craft</p>
+              <h2 class="section-title">Born in Bandra West, Rooted Across India</h2>
+              <p>
+                BloomOra began with a simple observation: milestone celebrations deserve the quiet
+                discipline of architectural design and the warmth of a personal family host. Too
+                often, families were forced to coordinate fragmented decorators, caterers, and sound
+                vendors on their own.
+              </p>
+              <p>
+                From intimate lakeside ceremonies in Udaipur and coastal gatherings in Alibaug to
+                heritage fort celebrations in Jaipur and corporate galas in Mumbai, our studio brings
+                every creative and logistical thread under one thoughtful roof.
+              </p>
+              <div class="story-signature">
+                <div class="sig-block">
+                  <strong>Meera Kulkarni</strong>
+                  <span>Founder &amp; Creative Director</span>
+                </div>
+                <div class="sig-block">
+                  <strong>Pali Hill, Mumbai</strong>
+                  <span>Studio Flagship Since 2018</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="story-media">
+              <img
+                src="/src/assets/images/service_wedding_arch_1796061552772.jpg"
+                alt="Handcrafted blush rose and jasmine ceremony mandap"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <div class="stats-strip" aria-label="Studio Milestones">
+            <div class="stat-card">
+              <span class="stat-num tabular-nums">420+</span>
+              <span class="stat-label">Celebrations designed and delivered since 2018</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num tabular-nums">18</span>
+              <span class="stat-label">Heritage, coastal &amp; metro Indian destinations</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num tabular-nums">65+</span>
+              <span class="stat-label">Partner floral guilds, chefs &amp; master artisans</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num tabular-nums">98.4%</span>
+              <span class="stat-label">On-schedule event timeline execution rate</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="purpose-section" aria-label="Mission and Vision">
+        <div class="container">
+          <div class="purpose-grid">
+            <article class="purpose-card">
+              <p class="purpose-index">01. Our Mission</p>
+              <h2 class="purpose-title">Unburden Hosts, Honor Craft</h2>
+              <p>
+                To translate every client’s cultural traditions, personal stories, and aesthetic
+                sensibilities into cohesive, stress-free celebrations—backed by itemized INR budgets,
+                verified regional artisans, and disciplined timeline management.
+              </p>
+            </article>
+
+            <article class="purpose-card">
+              <p class="purpose-index">02. Our Vision</p>
+              <h2 class="purpose-title">Timeless Indian Scenography</h2>
+              <p>
+                To set the benchmark for contemporary Indian event design—where farm-direct
+                botanicals, handloom textiles, heirloom culinary traditions, and architectural
+                restraint outshine fleeting trends.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="values-section">
+        <div class="container">
+          <p class="section-kicker">Core Principles</p>
+          <h2 class="section-title">What Guides Every Celebration</h2>
+
+          <div class="values-grid">
+            <article class="value-card">
+              <h3 class="value-title">01. Intentional Design</h3>
+              <p>
+                Every floral palette, table runner, and lighting cue is proportioned to the venue’s
+                natural architecture rather than forced into generic templates.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <h3 class="value-title">02. Transparent Stewardship</h3>
+              <p>
+                Clients receive clear vendor breakdowns, real production schedules, and candid
+                guidance without hidden commissions or last-minute surprises.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <h3 class="value-title">03. Calm On-Site Precision</h3>
+              <p>
+                Our production directors manage load-ins, artist soundchecks, and guest hospitality
+                quietly behind the scenes so hosts stay fully present.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="team-section">
+        <div class="container">
+          <p class="section-kicker">Studio Leadership</p>
+          <h2 class="section-title">The Minds Behind BloomOra</h2>
+
+          <div class="team-grid">
+            <article class="team-card">
+              <div class="team-monogram" aria-hidden="true">MK</div>
+              <h3 class="team-name">Meera Kulkarni</h3>
+              <p class="team-role">Founder &amp; Creative Director</p>
+              <p class="team-bio">
+                Architect turned event scenographer with 12 years directing destination weddings and
+                textile-led installations across Rajasthan and Maharashtra.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-monogram" aria-hidden="true">RD</div>
+              <h3 class="team-name">Rohan Deshmukh</h3>
+              <p class="team-role">Head of Spatial Production &amp; Venues</p>
+              <p class="team-bio">
+                Leads heritage palace buyouts, structural mandap engineering, acoustic planning, and
+                multi-day guest logistics nationwide.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-monogram" aria-hidden="true">KN</div>
+              <h3 class="team-name">Kavya Nair</h3>
+              <p class="team-role">Culinary &amp; Hospitality Director</p>
+              <p class="team-bio">
+                Curates heirloom regional Indian banquet menus, artisanal mithai tables, and
+                white-glove concierge teams for multi-generational gatherings.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-bloomora" class="cta-section">
+        <div class="container cta-inner">
+          <div class="cta-copy">
+            <p class="section-kicker">Begin Your Celebration</p>
+            <h2 class="section-title">Ready to Plan With BloomOra?</h2>
+            <p>
+              Visit our Bandra West atelier or connect with our concierge desk at
+              concierge@bloomora.in and +91 22 4890 3210 for a tailored celebration consultation.
+            </p>
+          </div>
+
+          <a href="explore.html" class="btn-rose-solid">
+            <span>Explore Services</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>BloomOra · Events · Moments · Memories</span>
+        <span>Pali Hill, Bandra West, Mumbai 400050 · +91 22 4890 3210</span>
+        <span>© 2026 BloomOra</span>
+      </div>
+    </footer>
+  </body>
+</html>
+```
